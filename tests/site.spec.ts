@@ -106,7 +106,7 @@ test("invalid preferences and unavailable storage do not break the site", async 
       if (blocked) Object.defineProperty(window, "localStorage", { get() { throw new Error("Storage blocked"); } });
       else { localStorage.setItem("saybir-lang", "invalid"); localStorage.setItem("saybir-theme", "invalid"); }
     }, blocked);
-    await page.goto("http://127.0.0.1:3000/apps/hushloom/privacy");
+    await page.goto(new URL("/apps/hushloom/privacy", test.info().project.use.baseURL).href);
     await page.getByRole("button", { name: "Switch to English" }).click();
     await expect(page.locator("h1")).toHaveText("Hushloom Privacy Policy");
     await page.getByRole("button", { name: "Switch to light theme" }).click();

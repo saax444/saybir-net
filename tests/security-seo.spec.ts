@@ -52,3 +52,19 @@ test('sitemap, robots and structured data accurately describe public content',as
  expect((await request.get('/apps/missing-app')).status()).toBe(404);
  expect(await (await request.get('/apps/missing-app')).text()).toContain('noindex');
 });
+
+// CDN rewriting is absent locally, so this also runs against QA_BASE_URL after release.
+test('public contact text survives CDN delivery and language changes', async ({request,page}) => {
+ const response = await request.get('/apps/retro-snake/privacy');
+ expect(await response.text()).not.toContain('class="__cf_email__"');
+ const errors: string[] = [];
+ page.on('pageerror', error => errors.push(error.message));
+ await page.goto('/apps/retro-snake/privacy');
+ await expect(page.locator('main')).toContainText('hello@saybir.net');
+ await page.getByRole('button', {name: 'Switch to English'}).click();
+ await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+ await expect(page.locator('main')).toContainText('hello@saybir.net');
+ await page.getByRole('button', {name: 'Türkçeye geç'}).click();
+ await expect(page.locator('html')).toHaveAttribute('lang', 'tr');
+ expect(errors).toEqual([]);
+});
