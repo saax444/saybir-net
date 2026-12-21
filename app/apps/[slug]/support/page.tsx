@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { createMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BrandLogo from "@/components/BrandLogo";
@@ -90,7 +92,7 @@ const supportBySlug: Record<string, SupportConfig> = {
       "Ayet ve hadis",
         ],
   },
-  "melody-map": {
+  "melodymap": {
     intro: "Melody Map için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
     topics: [
       "Müzik içeriklerinin yüklenmesi",
@@ -142,7 +144,7 @@ const supportBySlug: Record<string, SupportConfig> = {
       "Harici hizmet bağlantısı",
         ],
   },
-  "refrefref": {
+  "ref-ref-ref": {
     intro: "Ref!Ref!Ref! için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
     topics: [
       "Oyun kontrolleri",
@@ -185,6 +187,29 @@ const supportBySlug: Record<string, SupportConfig> = {
         ],
   },
 };
+
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const app = getApp((await params).slug);
+
+  if (!app) {
+    return {
+      title: "Sayfa bulunamadı",
+      robots: { index: false, follow: false },
+    };
+  }
+
+  return createMetadata({
+    title: `${app.name} Destek | saybir.net`,
+    description: `${app.name} uygulaması için teknik destek, kullanım soruları, sorun giderme ve iletişim bilgileri.`,
+    path: `/apps/${app.slug}/support`,
+    image: app.image,
+  });
+}
 
 export default async function SupportPage({
   params,

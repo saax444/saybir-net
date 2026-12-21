@@ -1,12 +1,10 @@
+import { createMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import styles from "../[slug]/app-page.module.css";
 
-export const metadata: Metadata = {
-  title: "Hushloom — saybir.net",
-  description: "Yağmur, ateş, rüzgâr, fırtına, orman ve diğer gerçek ambiyansları karıştırarak kişisel uyku ve odak ortamları oluşturun.",
-};
+
 
 export default function HushloomPage() {
   return (
@@ -61,3 +59,10 @@ export default function HushloomPage() {
     </div>
   );
 }
+
+export const metadata: Metadata = createMetadata({
+  title: "Hushloom - Uyku ve Rahatlama Sesleri | saybir.net",
+  description: "Yağmur, ateş, rüzgâr, fırtına ve orman sesleriyle kişisel uyku ve odak ortamları oluşturun.",
+  path: "/apps/hushloom",
+  image: "/apps/hushloom.png",
+});

@@ -1,4 +1,10 @@
+import {
+  mobileApplicationSchema,
+  appBreadcrumbSchema,
+  serializeSchema,
+} from "@/lib/schema";
 import type { Metadata } from "next";
+import { createMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BrandLogo from "@/components/BrandLogo";
@@ -7,15 +13,66 @@ import styles from "./app-page.module.css";
 
 export function generateStaticParams() { return apps.map((app) => ({ slug: app.slug })); }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+const seoTitles: Record<string, string> = {
+  "ezan-vakti": "Ezan Vakti - Namaz Vakitleri ve Kıble",
+  "susadim": "Susadım - Su İçme Hatırlatıcısı",
+  "carsave-ai": "CarSave AI - Araç Bakım ve Takip",
+  "hilock": "HiLock - Uygulama Kilitleme",
+  "oduyorum": "Ödüyorum - Gelir ve Gider Takibi",
+  "yemekolay": "Yemekolay - Yemek ve Tarif Önerileri",
+  "kedilik": "Kedilik - Kedi Sağlık ve Bakım Takibi",
+  "usenme-yap": "Üşenme Yap - Görev ve Alışkanlık Takibi",
+  "ne-secsem": "Ne Seçsem? - Film, Dizi ve Kitap Önerileri",
+  "velomate": "VeloMate - Bisiklet Sürüş ve Bakım Takibi",
+  "vibelens": "VibeLens - Sohbet ve İletişim Analizi",
+  "melodymap": "Melody Map - Müzik Keşfi ve Önerileri",
+  "history": "HiStory - Günlük Tarih Bilgileri",
+  "tartarot": "TarTarot - Tarot Kartları ve Yorumları",
+  "retro-snake": "Retro Snake - Klasik Yılan Oyunu",
+  "bold-block-arcade": "Bold Block Arcade - Blok Bulmaca Oyunu",
+  "ref-ref-ref": "Ref!Ref!Ref! - Refleks ve Hız Oyunu",
+};
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
   const app = getApp((await params).slug);
-  return app ? { title: `${app.name} — saybir.net`, description: app.description } : {};
+
+  if (!app) {
+    return {
+      title: "Uygulama bulunamadı",
+      robots: { index: false, follow: false },
+    };
+  }
+
+  return createMetadata({
+    title: `${seoTitles[app.slug] ?? app.name} | saybir.net`,
+    description: app.description,
+    path: `/apps/${app.slug}`,
+    image: app.image,
+    appStoreUrl: app.appStoreUrl,
+  });
 }
 
 export default async function AppPage({ params }: { params: Promise<{ slug: string }> }) {
   const app = getApp((await params).slug);
   if (!app) notFound();
   return <div className={styles.page}>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: serializeSchema(mobileApplicationSchema(app)),
+      }}
+    />
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: serializeSchema(appBreadcrumbSchema(app)),
+      }}
+    />
+
     <nav className={styles.nav}><div className={styles.navInner}><BrandLogo /><Link className={styles.back} href="/#uygulamalar">← Tüm uygulamalar</Link></div></nav>
     <main className={styles.main}>
       <section className={styles.hero}>

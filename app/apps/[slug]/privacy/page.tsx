@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { createMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BrandLogo from "@/components/BrandLogo";
@@ -270,7 +272,7 @@ const privacyBySlug: Record<string, PrivacyConfig> = {
       },
     ],
   },
-  "melody-map": {
+  "melodymap": {
     name: "Melody Map",
     summary: "müzik keşfi ve müzikle ilişkili deneyimler sunan bir iOS uygulamasıdır.",
     sections: [
@@ -426,7 +428,7 @@ const privacyBySlug: Record<string, PrivacyConfig> = {
       },
     ],
   },
-  "refrefref": {
+  "ref-ref-ref": {
     name: "Ref!Ref!Ref!",
     summary: "refleks, hız ve skor odaklı bir mobil oyundur.",
     sections: [
@@ -547,6 +549,29 @@ const privacyBySlug: Record<string, PrivacyConfig> = {
     ],
   },
 };
+
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const app = getApp((await params).slug);
+
+  if (!app) {
+    return {
+      title: "Sayfa bulunamadı",
+      robots: { index: false, follow: false },
+    };
+  }
+
+  return createMetadata({
+    title: `${app.name} Gizlilik Politikası | saybir.net`,
+    description: `${app.name} uygulaması için veri kullanımı, gizlilik tercihleri, uygulama izinleri ve veri silme bilgileri.`,
+    path: `/apps/${app.slug}/privacy`,
+    image: app.image,
+  });
+}
 
 export default async function PrivacyPage({
   params,

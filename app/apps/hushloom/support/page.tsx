@@ -1,12 +1,10 @@
+import { createMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import styles from "../../[slug]/app-page.module.css";
 
-export const metadata: Metadata = {
-  title: "Hushloom Destek — saybir.net",
-  description: "Hushloom teknik destek ve yardım sayfası.",
-};
+
 
 export default function HushloomSupportPage() {
   return (
@@ -101,3 +99,10 @@ export default function HushloomSupportPage() {
     </div>
   );
 }
+
+export const metadata: Metadata = createMetadata({
+  title: "Hushloom Destek | saybir.net",
+  description: "Hushloom teknik destek ve yardım sayfası.",
+  path: "/apps/hushloom/support",
+  image: "/apps/hushloom.png",
+});

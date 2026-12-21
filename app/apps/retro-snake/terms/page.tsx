@@ -1,3 +1,12 @@
+import { createMetadata } from "@/lib/seo";
+import type { Metadata } from "next";
 import RetroSnakeLegal from "@/components/RetroSnakeLegal";
-export const metadata = { title: "Retro Snake · Kullanım Koşulları" };
+
 export default function Page() { return <RetroSnakeLegal documentID="terms" />; }
+
+export const metadata: Metadata = createMetadata({
+  title: "Retro Snake Kullanım Koşulları | saybir.net",
+  description: "Retro Snake oyununun kullanım koşulları.",
+  path: "/apps/retro-snake/terms",
+  image: "/apps/retro-snake.png",
+});

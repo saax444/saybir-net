@@ -1,12 +1,10 @@
+import { createMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import styles from "../../[slug]/app-page.module.css";
 
-export const metadata: Metadata = {
-  title: "Hushloom Gizlilik Politikası — saybir.net",
-  description: "Hushloom uygulamasının gizlilik politikası.",
-};
+
 
 export default function HushloomPrivacyPage() {
   return (
@@ -106,3 +104,10 @@ export default function HushloomPrivacyPage() {
     </div>
   );
 }
+
+export const metadata: Metadata = createMetadata({
+  title: "Hushloom Gizlilik Politikası | saybir.net",
+  description: "Hushloom uygulamasının gizlilik politikası.",
+  path: "/apps/hushloom/privacy",
+  image: "/apps/hushloom.png",
+});
