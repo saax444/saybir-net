@@ -65,7 +65,6 @@
     ],
     "hilock": [
       "/films/hilock-0.webp",
-      "/films/hilock-1.webp",
       "/films/hilock-2.webp"
     ],
     "yemekolay": [
@@ -101,6 +100,11 @@
       "/films/susadim-0.webp",
       "/films/susadim-1.webp",
       "/films/susadim-2.webp"
+    ],
+    "retro-snake": [
+      "/films/retro-snake-0.webp",
+      "/films/retro-snake-1.webp",
+      "/films/retro-snake-2.webp"
     ]
   }
 }

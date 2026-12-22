@@ -1,3 +1,4 @@
+import { getGuide } from "@/data/guide";
 import type { Metadata } from "next";
 import { getApp } from "./apps";
 
@@ -26,9 +27,10 @@ const sections: Record<string, [string, string]> = {
 export function appMetadata(slug: string, section?: string): Metadata {
   const app = getApp(slug);
   if (!app) return { robots: { index: false, follow: false } };
+  const guide = section ? undefined : getGuide(slug);
   const detail = section ? sections[section] : undefined;
-  const metadata = pageMetadata(`/apps/${slug}${section ? `/${section}` : ""}`, detail ? `${app.name} · ${detail[0]}` : app.name,
-    detail ? `${app.name} ${detail[1]}.` : app.description, app.image);
+  const metadata = pageMetadata(`/apps/${slug}${section ? `/${section}` : ""}`, detail ? `${app.name} · ${detail[0]}` : guide?.title ?? app.name,
+    detail ? `${app.name} ${detail[1]}.` : guide?.description ?? app.description, app.image);
   const appId = app.appStoreUrl?.match(/id(\d+)(?:[/?#]|$)/)?.[1];
   return appId ? { ...metadata, itunes: { appId } } : metadata;
 }

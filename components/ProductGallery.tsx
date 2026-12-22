@@ -4,12 +4,24 @@ import Image from "next/image";
 import { useSitePreferences } from "./SitePreferences";
 import "./ProductGallery.css";
 
+const captions: Record<string, {tr: string[], en: string[]}> = {
+  hilock: {
+    tr: ["Altı haneli PIN ve biyometrik giriş", "Hatalı PIN denemesi sınırı ve bekleme süresi ayarları"],
+    en: ["Six-digit PIN and biometric sign-in", "Failed PIN attempt limit and lockout duration settings"],
+  },
+  "retro-snake": {
+    tr: ["Filiz Vadisi’nde ilk bölüm ve yön okları", "Bölüm ve antrenman seçenekleri", "Filiz, Mercan, Buzul ve Gece karakterleri"],
+    en: ["First level in Filiz Valley with directional arrows", "Level and practice options", "Filiz, Mercan, Buzul and Gece characters"],
+  },
+};
+
 export default function ProductGallery({ slug, name }: { slug: string; name: string }) {
   const { lang } = useSitePreferences();
+  const labels = captions[slug]?.[lang];
   const images = (screens as Record<string,string[]>)[slug] ?? [];
   if (!images.length) return null;
   return <section className={`product-gallery product-gallery--${slug}`} aria-label={lang === "tr" ? "Uygulama ekranları" : "App screenshots"}>
-    <div className="product-gallery__heading"><span>01 — {lang === "tr" ? "DENEYİM" : "THE EXPERIENCE"}</span><h2>{lang === "tr" ? "Her ayrıntısıyla." : "Every detail considered."}</h2><p>{lang === "tr" ? "Uygulamanın içinden gerçek ekranlar." : "Real screens from inside the app."}</p></div>
-    <div className="product-gallery__screens">{images.map((src,i)=><figure key={i}><Image src={src} alt={`${name} — ${lang === "tr" ? "ekran" : "screen"} ${i+1}`} width={960} height={2078} sizes="(max-width: 700px) 65vw, 27vw"/><figcaption>0{i+1} / {name}</figcaption></figure>)}</div>
+    <div className="product-gallery__heading"><span>01 — {lang === "tr" ? "DENEYİM" : "THE EXPERIENCE"}</span><h2>{labels ? name + (lang === "tr" ? " ekranları" : " screenshots") : lang === "tr" ? "Her ayrıntısıyla." : "Every detail considered."}</h2><p>{lang === "tr" ? "Uygulamanın içinden gerçek ekranlar." : "Real screens from inside the app."}</p></div>
+    <div className="product-gallery__screens">{images.map((src,i)=><figure key={i}><Image src={src} alt={labels ? `${name} — ${labels[i]}` : `${name} — ${lang === "tr" ? "ekran" : "screen"} ${i+1}`} width={960} height={2078} sizes="(max-width: 700px) 65vw, 27vw"/><figcaption>0{i+1} / {labels?.[i] ?? name}</figcaption></figure>)}</div>
   </section>;
 }

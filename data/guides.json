@@ -1,0 +1,58 @@
+{
+  "hilock": {
+    "title": "HiLock ile iPhone ve iPad’de Uygulama Kilidi",
+    "h1": "HiLock ile uygulamalarını kilitle",
+    "description": "HiLock ile uygulama seçmeyi, altı haneli PIN oluşturmayı ve Face ID ile erişimi öğren. Ücretsiz sürümün kapsamını ve Pro seçeneklerini incele.",
+    "heading": "Uygulama kilidi nasıl kurulur?",
+    "steps": [
+      {
+        "label": "Ekran Süresi izni",
+        "body": "iPhone veya iPad’de HiLock’u aç. Seçtiğin uygulamalara erişimi sınırlamak için Ekran Süresi izni ver."
+      },
+      {
+        "label": "Uygulama seçimi",
+        "body": "Kilitlemek istediğin uygulamayı seç. HiLock diğer uygulamalardaki mesajlarını, hesap bilgilerini veya parolalarını okumaz."
+      },
+      {
+        "label": "PIN ayarı",
+        "body": "Altı haneli bir PIN oluştur. Desteklenen cihazlarda kilidi Face ID veya Touch ID ile de açabilirsin."
+      },
+      {
+        "label": "Yanlış PIN girildiğinde ne olur?",
+        "body": "Art arda yanlış denemelerden sonra erişim geçici olarak kilitlenir. Hatalı denemeler sürdükçe bekleme süresi uzar."
+      },
+      {
+        "label": "Ücretsiz sürüm ve Pro arasındaki fark nedir?",
+        "body": "Ücretsiz sürümde bir uygulamayı kilitleyebilirsin ve reklamlar gösterilir. Pro ile uygulama sınırı kalkar ve reklamlar kaldırılır."
+      }
+    ]
+  },
+  "retro-snake": {
+    "title": "Retro Snake – iPhone için Klasik Yılan Oyunu",
+    "h1": "Retro Snake: 1000 bölümlük yılan oyunu",
+    "description": "Retro Snake’te 10 dünya ve 1000 bölümü keşfet. iPhone’da oklarla veya dokunarak yön vermeyi öğren, can harcamadan antrenman yap.",
+    "heading": "Retro Snake nasıl oynanır?",
+    "steps": [
+      {
+        "label": "Ok tuşlarıyla yön verme",
+        "body": "Ekrandaki oklarla yılanı yeme doğru yönlendir. Her yemle uzayan gövdene, taş duvarlara ve oyun alanının kenarlarına çarpmamaya çalış."
+      },
+      {
+        "label": "Dokunmatik kontrol",
+        "body": "Yatay ilerlerken yılanın başının üstüne veya altına dokun. Dikey ilerlerken dönmek istediğin tarafta, başın sağına veya soluna dokun."
+      },
+      {
+        "label": "Dünyalar ve karakterler",
+        "body": "Filiz Vadisi’nden başlayarak 10 dünyada toplam 1000 bölüm oyna. Altı karakter arasından seçim yap ve kolay, normal veya zor modda kendini dene."
+      },
+      {
+        "label": "Canlar nasıl yenilenir?",
+        "body": "Ücretsiz sürümde en fazla beş can birikir. Eksik canların her 15 dakikada birer birer yenilenir."
+      },
+      {
+        "label": "Can harcamadan oynayabilir miyim?",
+        "body": "Evet. Ana menüden antrenmanı seçerek can harcamadan dönüşleri çalışabilir ve iki kontrol yöntemini deneyebilirsin."
+      }
+    ]
+  }
+}

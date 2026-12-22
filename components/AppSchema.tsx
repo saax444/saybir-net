@@ -1,3 +1,4 @@
+import { getGuide } from "@/data/guide";
 import { getApp } from "@/data/apps";
 import { siteUrl } from "@/data/seo";
 
@@ -12,10 +13,10 @@ export default function AppSchema({ slug }: { slug: string }) {
         "@type": "MobileApplication",
         "@id": url + "#application",
         name: app.name,
-        description: app.description,
+        description: getGuide(slug)?.description ?? app.description,
         url,
         image: new URL(app.image, siteUrl).href,
-        operatingSystem: "iOS",
+        operatingSystem: slug === "hilock" ? "iOS, iPadOS, macOS" : "iOS",
         softwareVersion: app.version,
         installUrl: app.appStoreUrl,
       },
