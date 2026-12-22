@@ -45,6 +45,14 @@ const captions: Record<string, {tr: string[], en: string[]}> = {
     tr: ["Araç profili ve yaklaşan bakım", "Aylık bakım planı ve kayıt ekleme", "Sigorta, muayene ve MTV tarihleri"],
     en: ["Vehicle profile and upcoming service", "Monthly maintenance plan and new entry button", "Insurance, inspection and motor vehicle tax dates"],
   },
+  "ne-secsem": {
+    tr: ["Film, dizi ve kitap seçimi, ruh hali ve süre filtreleri"],
+    en: ["Movie, TV and book options with mood and runtime filters"],
+  },
+  melodymap: {
+    tr: ["Hard Rock Essentials ve Metal Discovery listeleri ile müzik servisi seçenekleri"],
+    en: ["Hard Rock Essentials and Metal Discovery playlists with music service options"],
+  },
   hilock: {
     tr: ["Altı haneli PIN ve biyometrik giriş", "Hatalı PIN denemesi sınırı ve bekleme süresi ayarları"],
     en: ["Six-digit PIN and biometric sign-in", "Failed PIN attempt limit and lockout duration settings"],
@@ -55,14 +63,31 @@ const captions: Record<string, {tr: string[], en: string[]}> = {
   },
 };
 
+const examples = {
+  "ne-secsem": {
+    tr: ["Kısa bir film akşamı", "Film sekmesini aç.", "Gülmek istiyorum seçeneğini işaretle.", "90 dakikanın altında filtresini aç ve öneri al."],
+    en: ["A short movie night", "Open the movie tab.", "Choose the mood “I want to laugh”.", "Filter for films under 90 minutes and get a pick."],
+  },
+  melodymap: {
+    tr: ["Hard Rock keşfi", "Sevdiğin rock sanatçılarını seç.", "Listeler’de Hard Rock Essentials’ı bul.", "Dinlemek için tercih ettiğin müzik servisinde aç."],
+    en: ["Discover hard rock", "Choose your favourite rock artists.", "Find Hard Rock Essentials in Lists.", "Open it in your preferred music service to listen."],
+  },
+};
+
 export default function ProductGallery({ slug, name }: { slug: string; name: string }) {
   const { lang } = useSitePreferences();
+  const example = slug === "ne-secsem" || slug === "melodymap" ? examples[slug][lang] : undefined;
   const labels = captions[slug]?.[lang];
   const images = (screens as Record<string,string[]>)[slug] ?? [];
   if (!images.length) return null;
   return <section className={`product-gallery product-gallery--${slug}`} aria-label={lang === "tr" ? "Uygulama ekranları" : "App screenshots"}>
     <div className="product-gallery__heading"><span>01 — {lang === "tr" ? "DENEYİM" : "THE EXPERIENCE"}</span><h2>{labels ? name + (lang === "tr" ? " ekranları" : " screenshots") : lang === "tr" ? "Her ayrıntısıyla." : "Every detail considered."}</h2><p>{lang === "tr" ? "Uygulamanın içinden gerçek ekranlar." : "Real screens from inside the app."}</p></div>
     <div className="product-gallery__screens">{images.map((src,i)=><figure key={i}><Image src={src} alt={labels ? `${name} — ${labels[i]}` : `${name} — ${lang === "tr" ? "ekran" : "screen"} ${i+1}`} width={960} height={2078} sizes="(max-width: 700px) 65vw, 27vw"/><figcaption>0{i+1} / {labels?.[i] ?? name}</figcaption></figure>)}
+      {example && <aside className="daily-example">
+        <small>{lang === "tr" ? "KULLANIM ÖRNEĞİ" : "EXAMPLE"}</small>
+        <h3>{example[0]}</h3>
+        <ol>{example.slice(1).map((step, index) => <li key={step}><span aria-hidden="true">0{index+1}</span>{step}</li>)}</ol>
+      </aside>}
       {slug === "usenme-yap" && <aside className="daily-example">
         <small>{lang === "tr" ? "ÖRNEK PLAN" : "SAMPLE PLAN"}</small>
         <h3>{lang === "tr" ? "Pazar akşamı" : "Sunday evening"}</h3>

@@ -35,7 +35,7 @@ html[data-theme="light"] .product-gallery img{filter:grayscale(1)}
   object-position: top;
 }
 .product-gallery--bold-block-arcade figure:first-child img { aspect-ratio: 720 / 1330; }
-.product-gallery--usenme-yap .product-gallery__screens {
+:is(.product-gallery--usenme-yap,.product-gallery--ne-secsem,.product-gallery--melodymap) .product-gallery__screens {
   display:grid;
   grid-template-columns:minmax(0, 320px) minmax(0, 1fr);
   align-items:center;
@@ -55,5 +55,7 @@ html[data-theme="light"] .product-gallery img{filter:grayscale(1)}
 .daily-example ol {padding:0;margin:0;list-style:none}
 .daily-example li {display:flex;gap:18px;border-top:1px solid var(--line);padding:17px 0;line-height:1.5;font-size:15px}
 .daily-example time {color:var(--muted);font-variant-numeric:tabular-nums}
-@media(max-width:700px){.product-gallery--usenme-yap .product-gallery__screens{grid-template-columns:1fr;overflow:visible}.product-gallery--usenme-yap figure{min-width:0;max-width:320px;margin:auto}}
+@media(max-width:700px){:is(.product-gallery--usenme-yap,.product-gallery--ne-secsem,.product-gallery--melodymap) .product-gallery__screens{grid-template-columns:1fr;overflow:visible}:is(.product-gallery--usenme-yap,.product-gallery--ne-secsem,.product-gallery--melodymap) figure{min-width:0;max-width:320px;margin:auto}}
 .product-gallery--carsave-ai figure:last-child img {aspect-ratio:720 / 930;object-position:50% 48%}
+.product-gallery--ne-secsem img {aspect-ratio:720 / 1380;object-fit:cover;object-position:top}
+.daily-example li > span {color:var(--muted);font-variant-numeric:tabular-nums}

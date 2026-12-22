@@ -334,5 +334,61 @@
         "body": "Puan, girdiğin bakım, kilometre, lastik ve sıvı kayıtlarına göre hesaplanır. Aracın mekanik durumunu doğrudan ölçmez."
       }
     ]
+  },
+  "ne-secsem": {
+    "title": "Ne Seçsem? – Film, Dizi ve Kitap Önerileri",
+    "h1": "Bugün ne izlesem, ne okusam?",
+    "description": "Ne Seçsem? ile ruh halini seç, film önerilerini süreye göre daralt. Dizi ve kitap önerilerini keşfet, favorilerini ve tamamladıklarını kaydet.",
+    "heading": "Ruh haline göre nasıl film seçersin?",
+    "steps": [
+      {
+        "label": "Ne izlemek istediğini belirle",
+        "body": "Film sekmesini aç. Örneğin eğlenceli bir akşam için Gülmek istiyorum seçeneğini işaretle. Tür konusunda emin değilsen Kararsızım seçeneğini dene."
+      },
+      {
+        "label": "Süreyi ve ülkeyi seç",
+        "body": "Vaktin kısıtlıysa 90 dakikanın altında filtresini aç. Belirli bir ülkenin sinemasını keşfetmek istiyorsan ülke seçimini de değiştir."
+      },
+      {
+        "label": "Öneriyi incele",
+        "body": "Benim için seç düğmesine dokun. Öneriyi daha sonra değerlendirmek istersen favorilerine ekle. İzlediğin içerikleri tamamlandı olarak kaydedebilirsin."
+      },
+      {
+        "label": "Dizi önerilerini nasıl keşfedersin?",
+        "body": "Dizi sekmesine geç ve o günkü ruh halini seç. Yeni bir dizi arıyorsan öneriyi incele, aklında bir yapım varsa adını arat."
+      },
+      {
+        "label": "Sırada hangi kitabı okusam?",
+        "body": "Kitap sekmesinden bir öneri al. Okumak istediğin kitapları favorilerine ekle. Kitabı bitirdiğinde tamamlandı olarak işaretleyerek okuduklarını takip et."
+      }
+    ]
+  },
+  "melodymap": {
+    "title": "Melody Map ile Müzik Zevkine Göre Şarkı Önerileri",
+    "h1": "Sevdiğin sanatçılardan yola çıkarak yeni müzik keşfet",
+    "description": "Melody Map’te sevdiğin türleri ve sanatçıları seç. Şarkı önerilerini favorilerine kaydet ve dinlemek için desteklenen müzik servisinde aç.",
+    "heading": "Müzik zevkine göre nasıl şarkı bulursun?",
+    "steps": [
+      {
+        "label": "Bir türle başla",
+        "body": "Örneğin gitar ağırlıklı parçalar arıyorsan müzik tercihlerin arasında Hard Rock’ı seç. Dinlemeyi sevdiğin sanatçıları da ekle."
+      },
+      {
+        "label": "Şarkı önerisi al",
+        "body": "Keşfet ekranında Şarkı öner düğmesine dokun. Melody Map, seçtiğin türleri ve sanatçıları öneri oluştururken kullanır."
+      },
+      {
+        "label": "Favorilerine kaydet",
+        "body": "Daha sonra dinlemek istediğin parçaları favorilerine ekle. Tekrar aramak yerine Favoriler sekmesinden bu önerilere dönebilirsin."
+      },
+      {
+        "label": "Katalog listeleri nerede?",
+        "body": "Listeler sekmesinde hazır listeleri incele. Örneğin Hard Rock Essentials listesini açabilir veya seçtiğin sanatçılara göre kişisel bir liste oluşturabilirsin."
+      },
+      {
+        "label": "Şarkıları nerede dinleyebilirim?",
+        "body": "Önerilen parçayı dinlemek için desteklenen müzik servislerinden birini seç. Melody Map seni o servise yönlendirir. Uygulama içinde şarkı çalma veya indirme özelliği yoktur."
+      }
+    ]
   }
 }
