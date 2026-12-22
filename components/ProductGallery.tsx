@@ -13,6 +13,14 @@ const captions: Record<string, {tr: string[], en: string[]}> = {
     tr: ["Örnek analiz sonucu ve mesajlardaki iletişim ipuçları", "Sohbet ekran görüntüsü seçimi ve analiz adımları"],
     en: ["Sample analysis and communication cues in messages", "Selecting a chat screenshot and reviewing the analysis steps"],
   },
+  history: {
+    tr: ["Telefonun iletişimi değiştirmesi üzerine günlük hikâye", "Tarihte Bugün bölümündeki olaylar", "Bilim, uzay ve sanat gibi ilgi alanlarının seçimi"],
+    en: ["Daily story about how the telephone changed communication", "Events in On This Day", "Choosing interests such as science, space and art"],
+  },
+  oduyorum: {
+    tr: ["Aylık bakiye ve haftalık harcama grafiği", "Ödeme takibi, aylık bütçe ve birikim hedefi"],
+    en: ["Monthly balance and weekly spending chart", "Payment tracking, monthly budget and savings goal"],
+  },
   hilock: {
     tr: ["Altı haneli PIN ve biyometrik giriş", "Hatalı PIN denemesi sınırı ve bekleme süresi ayarları"],
     en: ["Six-digit PIN and biometric sign-in", "Failed PIN attempt limit and lockout duration settings"],

@@ -110,5 +110,61 @@
         "body": "VibeLens seçtiğin görseli cihazında analiz eder. Hesap ve diğer verilerin nasıl işlendiğini gizlilik sayfasında inceleyebilirsin. Özet, kişisel değerlendirme içindir ve tanı koymaz."
       }
     ]
+  },
+  "oduyorum": {
+    "title": "Ödüyorum ile Fatura ve Gider Takibi",
+    "h1": "Ödüyorum ile faturalarını ve giderlerini takip et",
+    "description": "Faturalarının son ödeme günlerini ve abonelik yenilemelerini takip et. Gelir ve giderlerini kaydet, haftalık harcamalarını ve aylık bütçeni gör.",
+    "heading": "Fatura ve abonelik takibi nasıl yapılır?",
+    "steps": [
+      {
+        "label": "Son ödeme tarihini kaydet",
+        "body": "Örneğin, ayın 15’inde ödenecek 480 TL’lik elektrik faturası için Faturalar bölümünden yeni bir kayıt aç. Elektrik kategorisini seç, tutarı ve son ödeme tarihini gir."
+      },
+      {
+        "label": "Ödeme hatırlatıcısını ayarla",
+        "body": "Fatura kaydında hatırlatmayı aç ve ne zaman bildirim almak istediğini seç. Hatırlatıcı sana ödeme gününü bildirir. Ödemeyi ayrıca yapman gerekir."
+      },
+      {
+        "label": "Abonelik yenilemelerini izle",
+        "body": "Örneğin bir müzik aboneliği için ücret, tekrarlama sıklığı ve sonraki ödeme tarihini kaydet. Yaklaşan yenilemeleri kontrol ederken bu kayda bakabilirsin."
+      },
+      {
+        "label": "Market harcaması haftalık giderlere nasıl eklenir?",
+        "body": "Ana sayfadan Gider ekle’yi seç. Örneğin 320 TL’lik alışverişi Market kategorisine kaydet ve işlem tarihini gir. İlgili haftanın harcama grafiğinde o günün toplamını kontrol et."
+      },
+      {
+        "label": "Aylık bütçede ne kadar kaldı?",
+        "body": "Ana sayfadaki aylık bakiye kartında kayıtlı gelir ve giderlerini karşılaştır. Market gibi belirli bir kategoriye ayırdığın tutarı ise Finansal Planlar bölümündeki aylık bütçelerden takip et."
+      }
+    ]
+  },
+  "history": {
+    "title": "HiStory ile Tarihte Bugün ve Günlük Bilgiler",
+    "h1": "HiStory ile her gün kısa bir tarih hikâyesi oku",
+    "description": "Her gün bir bilgi ve bir kısa hikâye keşfet. Tarihte Bugün bölümüne göz at, ilgi alanlarını seç ve sevdiğin içerikleri koleksiyonuna kaydet.",
+    "heading": "Bugün ne okuyabilirsin?",
+    "steps": [
+      {
+        "label": "Günün hikâyesi",
+        "body": "Bugün ekranında ücretsiz bir bilgi ve bir kısa hikâye seni bekler. Örneğin 1876 tarihli telefon kartında, sesin elektrik sinyalleriyle uzaklara taşınmasının iletişimi nasıl değiştirdiğini iki dakikada okuyabilirsin."
+      },
+      {
+        "label": "Tarihte Bugün",
+        "body": "Aynı günün farklı yıllarında neler yaşandığını görmek için günlük kartın altındaki olaylara göz at. Merak ettiğin bir olayı seçerek ayrıntılarını oku."
+      },
+      {
+        "label": "Zaman Makinesi",
+        "body": "Belirli bir yılı merak ediyorsan Zaman Makinesi’nde yılı seç. O yılla bağlantılı olayları, insanları ve keşifleri incele."
+      },
+      {
+        "label": "Keşfet bölümünü nasıl kişiselleştirirsin?",
+        "body": "Bilim, uzay veya sanat gibi ilgini çeken konuları seç. Yeniden okumak istediğin içerikleri koleksiyonuna kaydet. Premium ile koleksiyonuna çevrimdışı da ulaşabilirsin."
+      },
+      {
+        "label": "Günlük okuma hatırlatıcısı var mı?",
+        "body": "İstersen her gün saat 12.00’de bildirim almak için günlük hatırlatmayı açabilirsin."
+      }
+    ]
   }
 }
