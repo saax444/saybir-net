@@ -14,8 +14,8 @@ html[data-theme=light] .opening{background:radial-gradient(ellipse at 78% 51%,#c
 .opening__lower a:hover{scale:1.045}
 .opening__lower a span{font-size:1.35em}
 .opening__gallery{position:absolute;width:min(61vw,104svh);aspect-ratio:1;left:72%;top:53%;transform:translate(-50%,-50%);perspective:120vw}
-.opening__orbit{position:absolute;inset:0;transform-style:preserve-3d;transform:translate3d(var(--pan),var(--lift),0) rotate(var(--roll));transition:transform .65s ease-out}
-.planet{position:absolute;inset:13%;border-radius:50%;background:radial-gradient(circle at 30% 20%,#363876,#14172b 40%,#080913 72%);box-shadow:inset 4px 5px 8px #dbedff,inset 12px 20px 55px #7686ff99,-14px -20px 80px #6666ff50;mask-image:linear-gradient(140deg,black 15%,#0007 47%,transparent 76%)}
+.opening__orbit{position:absolute;inset:0;perspective:120vw;transform:translate3d(var(--pan),var(--lift),0) rotate(var(--roll));transition:transform .65s ease-out}
+.planet{pointer-events:none;position:absolute;inset:13%;border-radius:50%;background:radial-gradient(circle at 30% 20%,#363876,#14172b 40%,#080913 72%);box-shadow:inset 4px 5px 8px #dbedff,inset 12px 20px 55px #7686ff99,-14px -20px 80px #6666ff50;mask-image:linear-gradient(140deg,black 15%,#0007 47%,transparent 76%)}
 html[data-theme=light] .planet{background:linear-gradient(150deg,#fff,#a8b8ec,transparent);opacity:.7}
 .light-field{position:absolute;pointer-events:none;width:140%;height:125%;top:-19%;left:-22%;color:#96aaff;--glint:#fff4ed;overflow:visible;mask-image:radial-gradient(ellipse,#000 36%,transparent 71%)}
 html[data-theme=light] .light-field{color:#4954be;--glint:#8265d8}
