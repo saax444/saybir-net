@@ -1,3 +1,4 @@
+import Analytics from "@/components/Analytics";
 import type { Metadata } from "next";
 import "./globals.css";
 import { SITE_URL } from "@/lib/seo";
@@ -13,7 +14,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="tr">
-      <body>{children}</body>
+      <body>{children}<Analytics /></body>
     </html>
   );
 }

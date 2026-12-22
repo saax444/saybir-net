@@ -1,4 +1,5 @@
 "use client";
+import { cardIcon } from "@/lib/cardIcon";
 
 import { CSSProperties, PointerEvent, useRef } from "react";
 import Link from "next/link";
@@ -44,7 +45,7 @@ function AppCard({ app, index }: { app: AppInfo; index: number }) {
       <div className="app-card-topline">
         <span className="app-category">{app.category}</span>
       </div>
-      <img className="app-icon" src={app.image} alt={`${app.name} uygulama ikonu`} />
+      <img className="app-icon" src={cardIcon(app.image)} alt={`${app.name} uygulama ikonu`} />
       <div className="app-card-copy">
         <h3>{app.name}</h3>
         <p>{app.description}</p>
