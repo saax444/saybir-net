@@ -139,8 +139,10 @@ export default function Analytics({ slugs }: { slugs: string[] }) {
       <div style={{ background:"#101320", padding:18, maxHeight:"80dvh", overflowY:"auto", borderRadius:16, lineHeight:1.5 }}>
         <p>Sayfa ziyaretlerini ve App Store tıklamalarını ölçmek için Google Analytics çerezlerine izin veriyor musunuz? Veriler yurt dışında işlenebilir.</p>
         <details style={{marginTop:8}}>
-          <summary style={{cursor:"pointer"}}>Çerezler ve veri kullanımı</summary>
-          <p>Saybir, ana sayfa ve ürün ziyaretlerini ölçmek için Google’a sayfa yolu, cihaz ve tarayıcı bilgileri ile çerez kimliklerini iletir. Mağaza tıklamalarında ürün kimliği de iletilir. Tercihiniz bu tarayıcıda 180 gün saklanır. _ga ve _ga_KPKWWNPXP7 çerezlerinin süresi en fazla 180 gündür. Çerez tercihlerinden izninizi geri alabilirsiniz.</p>
+          <summary style={{cursor:"pointer"}}>Çerezler ve aydınlatma metni</summary>
+          <p>Veri sorumlusu Aziz Ahmet Saybir’dir. Analiz için açık rıza vermek isteğe bağlıdır. Reddetmeniz siteyi kullanmanızı engellemez.</p>
+          <p>Tarayıcınız üzerinden otomatik olarak toplanan verilerle ziyaret ve tıklama sayıları analiz edilir. Saybir, ana sayfa ve ürün ziyaretlerini ölçmek için Google’a sayfa yolu, cihaz ve tarayıcı bilgileri ile çerez kimliklerini iletir. Mağaza tıklamalarında ürün kimliği de iletilir. Tercihiniz bu tarayıcıda 180 gün saklanır. _ga ve _ga_KPKWWNPXP7 çerezlerinin süresi en fazla 180 gündür. Çerez tercihlerinden izninizi geri alabilirsiniz.</p>
+          <p>Google bağlantı sırasında IP adresinizi de alır. Rızanızı geri çekmek gelecekteki ölçümü durdurur. KVKK madde 11 kapsamındaki bilgi alma, düzeltme, silme ve diğer haklarınız için <a href="mailto:hello@saybir.net">hello@saybir.net</a> adresine başvurabilirsiniz.</p>
           <a style={{textDecoration:"underline"}} href="https://policies.google.com/technologies/partner-sites?hl=tr">Google’ın veri kullanımı</a>
         </details>
         <div style={{display:"flex", gap:8, marginTop:12}}>
