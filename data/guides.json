@@ -166,5 +166,61 @@
         "body": "İstersen her gün saat 12.00’de bildirim almak için günlük hatırlatmayı açabilirsin."
       }
     ]
+  },
+  "ref-ref-ref": {
+    "title": "Ref!Ref!Ref! – iPhone için Neon Refleks Oyunu",
+    "h1": "Ref!Ref!Ref! ile doğru anda dokun, serini koru",
+    "description": "Ref!Ref!Ref!’te aktif hedefe doğru anda dokun, üç yıldız için oyna ve 1000 bölüm boyunca her 20 bölümde değişen neon temaları keşfet.",
+    "heading": "Ref!Ref!Ref! nasıl oynanır?",
+    "steps": [
+      {
+        "label": "Aktif hedefi bul",
+        "body": "Neon şehirde parlayan halkayı takip et. İlk bölümde hızlanmadan önce hedefin nerede belirdiğine dikkat et."
+      },
+      {
+        "label": "Dokunuşunu zamanla",
+        "body": "Hedef aktifken ona bir kez dokun. Sonraki hedefe geçerken ritmini korumaya çalış. Art arda doğru dokunuşlarla serini uzatabilirsin."
+      },
+      {
+        "label": "Üç yıldız için oyna",
+        "body": "Bölüm sonunda yıldızlarını, puanını ve serini kontrol et. Daha iyi bir sonuç için aynı bölümü tekrar oynayabilir veya sonraki bölüme geçebilirsin."
+      },
+      {
+        "label": "1000 bölüm boyunca neler değişiyor?",
+        "body": "İlerledikçe bölümler zorlaşır. Her 20 bölümde 80’lerden esinlenen yeni bir görsel sezon başlar. Bölüm seçim ekranında hangi sezonda olduğunu görebilirsin."
+      },
+      {
+        "label": "Oyun stilini nasıl değiştirirsin?",
+        "body": "Stil Garajı’nı aç ve kilidini açtığın görünümler arasından birini seç. Yeni stili bir sonraki turda deneyebilirsin."
+      }
+    ]
+  },
+  "velomate": {
+    "title": "VeloMate ile Bisiklet Sürüş Kaydı ve Rota Planlama",
+    "h1": "VeloMate ile bisiklet sürüşünü kaydet, rotanı planla",
+    "description": "VeloMate ile sürüş mesafeni ve hızını kaydet, yakındaki bisiklet rotalarını keşfet ve bisikletinin bakımını tek yerden takip et.",
+    "heading": "Bisiklet sürüşü nasıl kaydedilir?",
+    "steps": [
+      {
+        "label": "Sürüş kaydını başlat",
+        "body": "Sürüş ekranını aç. Haritada başlangıç konumunu kontrol et ve yola çıkmadan önce sürüşü başlat. Sayaçta geçen süreyi ve katettiğin mesafeyi görebilirsin."
+      },
+      {
+        "label": "Haftalık mesafeni incele",
+        "body": "Sürüşü bitirdikten sonra ana ekrandaki haftalık özete bak. Burada toplam mesafeni ve tahmini kalori miktarını birlikte görebilirsin."
+      },
+      {
+        "label": "Apple Watch ve Apple Health",
+        "body": "Apple Watch uygulamasında sürüş süresini ve mesafeyi bileğinden takip edebilirsin. Apple Health entegrasyonu ise sürüş verilerini Sağlık uygulamasında izlemeni sağlar."
+      },
+      {
+        "label": "Yakındaki bisiklet rotaları nasıl bulunur?",
+        "body": "Keşfet ekranında bir yer ara veya yakındaki parkları ve bisiklet yollarını incele. Örneğin hafta sonu sürüşü için bir park seçip çevresindeki yolları haritada karşılaştır. Rota kataloğunun tamamı Premium’a dahildir."
+      },
+      {
+        "label": "Bisiklet bakımını nasıl takip edersin?",
+        "body": "Garajda bisiklet profilini aç. Bakım planında zincir yağlama, lastik basıncı ve fren kontrolü için gösterilen durumları karşılaştır. Premium ile sınırsız bisiklet profili oluşturabilirsin."
+      }
+    ]
   }
 }

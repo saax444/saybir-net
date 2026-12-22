@@ -21,6 +21,14 @@ const captions: Record<string, {tr: string[], en: string[]}> = {
     tr: ["Aylık bakiye ve haftalık harcama grafiği", "Ödeme takibi, aylık bütçe ve birikim hedefi"],
     en: ["Monthly balance and weekly spending chart", "Payment tracking, monthly budget and savings goal"],
   },
+  "ref-ref-ref": {
+    tr: ["Neon şehirde aktif hedefe dokunma", "Üç yıldız, puan ve seri özeti", "1000 bölüm ve neon sezonlar"],
+    en: ["Tapping the active target in a neon city", "Three stars, score and streak summary", "1,000 levels and neon seasons"],
+  },
+  velomate: {
+    tr: ["Haritada sürüş kaydını başlatma", "İstanbul’da bisiklet rotası keşfi", "Garajda zincir, lastik ve fren bakım planı"],
+    en: ["Starting a ride recording on the map", "Exploring cycling routes in Istanbul", "Chain, tyre and brake maintenance in the garage"],
+  },
   hilock: {
     tr: ["Altı haneli PIN ve biyometrik giriş", "Hatalı PIN denemesi sınırı ve bekleme süresi ayarları"],
     en: ["Six-digit PIN and biometric sign-in", "Failed PIN attempt limit and lockout duration settings"],

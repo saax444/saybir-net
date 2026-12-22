@@ -24,3 +24,8 @@ html[data-theme="light"] .product-gallery img{filter:grayscale(1)}
   object-fit: cover;
   object-position: 50% 63%;
 }
+.product-gallery--velomate figure img {
+  aspect-ratio: 720 / 1380;
+  object-fit: cover;
+  object-position: top;
+}
