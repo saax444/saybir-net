@@ -64,6 +64,7 @@ test("language and theme persist through navigation, reload and browser back", a
   await page.locator('.catalog-card[href="/apps/melodymap"]').click();
   await expect(page.locator("h1")).toHaveText("Melody Map");
   await page.getByRole("link", { name: "Support", exact: true }).click();
+  await expect(page).toHaveURL(/\/apps\/melodymap\/support$/);
   await expect(page.locator("h1")).toHaveText("Melody Map Support");
   await expect(page).toHaveTitle("Melody Map · Support · SAYBIR");
   await expect(page.getByText("Loading music content", { exact: true })).toBeVisible();
@@ -140,7 +141,7 @@ test("every product is selectable in the cinematic showcase", async ({ page }) =
     await expect(page.locator(`.product-artwork[data-world="${app.slug}"]`)).toBeVisible();
     await expect.poll(()=>page.locator(".product-artwork img").evaluateAll(images=>images.every(image=>(image as HTMLImageElement).complete&&(image as HTMLImageElement).naturalWidth>0))).toBe(true);
     await expect(page.locator(".product-artwork img").first()).toBeVisible();
-    await page.screenshot({ path: `../../outputs/world-${app.slug}.png`, animations: "disabled" });
+    await page.screenshot({ path: `test-results/visual/world-${app.slug}.png`, animations: "disabled" });
     await expect(page.locator(".world-fallback")).toHaveCount(0);
   }
 });

@@ -1,3 +1,4 @@
+import AppSchema from "@/components/AppSchema";
 import { appMetadata } from "@/data/seo";
 import ProductGallery from "@/components/ProductGallery";
 import PageTitle from "@/components/PageTitle";
@@ -22,6 +23,7 @@ export default async function AppPage({ params }: { params: Promise<{ slug: stri
   return <div className={styles.page}>
     <nav className={styles.nav}><div className={styles.navInner}><BrandLogo /><PreferenceControls/><Link className={styles.back} href="/#koleksiyon"><Text>{"← Tüm uygulamalar"}</Text></Link></div></nav>
     <PageTitle title={app.name}/><main className={styles.main}>
+      <AppSchema slug={app.slug} />
       <section className={styles.hero} style={{"--accent": app.accent} as React.CSSProperties}>
         <img className={styles.icon} src={app.image} alt={app.name} />
         <div><span className={styles.kicker}><Text>{app.category}</Text></span><h1><Text>{app.name}</Text></h1><p><Text>{app.description}</Text></p>

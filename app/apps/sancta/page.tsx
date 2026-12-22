@@ -1,3 +1,4 @@
+import AppSchema from "@/components/AppSchema";
 import { appMetadata } from "@/data/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -10,6 +11,7 @@ export default function Page() {
  return <div className={styles.page}>
   <nav className={styles.nav}><div className={styles.navInner}><BrandLogo/><PreferenceControls/><Link className={styles.back} href="/#koleksiyon"><Text>← Tüm uygulamalar</Text></Link></div></nav>
   <main className={styles.main}>
+      <AppSchema slug="sancta" />
    <section className={styles.hero}><img className={styles.icon} src="/apps/sancta.svg" alt="Sancta"/>
     <div><span className={styles.kicker}><Text>Geliştirme aşamasında</Text></span><h1>Sancta</h1><p><Text>Sancta, günlük yaşamda dua ve tefekküre yer açmak için geliştirilen bir iPhone ve iPad uygulamasıdır.</Text></p>
      <div className={styles.meta}><span>iPhone · iPad</span><span>iOS 18+</span></div>

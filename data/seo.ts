@@ -11,7 +11,7 @@ export function pageMetadata(path: string, title: string, description: string, i
     alternates: { canonical: path },
     openGraph: { title, description, url: path, siteName: "SAYBIR", locale: "tr_TR", type: "website", images: [{ url: image, alt: title }] },
     twitter: { card: "summary", title, description, images: [image] },
-    robots: { index: !isPreview, follow: true },
+    robots: { index: !isPreview, follow: true, googleBot: { index: !isPreview, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   };
 }
 
@@ -27,6 +27,8 @@ export function appMetadata(slug: string, section?: string): Metadata {
   const app = getApp(slug);
   if (!app) return { robots: { index: false, follow: false } };
   const detail = section ? sections[section] : undefined;
-  return pageMetadata(`/apps/${slug}${section ? `/${section}` : ""}`, detail ? `${app.name} · ${detail[0]}` : app.name,
+  const metadata = pageMetadata(`/apps/${slug}${section ? `/${section}` : ""}`, detail ? `${app.name} · ${detail[0]}` : app.name,
     detail ? `${app.name} ${detail[1]}.` : app.description, app.image);
+  const appId = app.appStoreUrl?.match(/id(\d+)(?:[/?#]|$)/)?.[1];
+  return appId ? { ...metadata, itunes: { appId } } : metadata;
 }

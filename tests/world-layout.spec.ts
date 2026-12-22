@@ -7,7 +7,7 @@ for (const [width,height,theme,lang] of [[320,740,'dark','tr'],[390,844,'dark','
  await page.addInitScript(({theme,lang})=>{localStorage.setItem('saybir-theme',theme);localStorage.setItem('saybir-lang',lang);},{theme,lang});
  await page.goto('/#story-hushloom');
  await expect(page.locator('.product-artwork')).toBeVisible();
- await page.locator('.work-stage').screenshot({path:`../../outputs/world-layout-${width}.png`});
+ await page.locator('.work-stage').screenshot({path:`test-results/visual/world-layout-${width}.png`});
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await expect(page.locator('.work-actions a')).toBeVisible();
  await page.getByRole('button',{name:lang==='tr'?'Tüm uygulamalar':'All apps',exact:false}).click();
@@ -23,7 +23,7 @@ for(const width of [390,1440]) test(`opening product showcase ${width}`,async({p
  await expect(page.locator('.opening__tile img')).toHaveCount(9);
  await expect(page.locator('.opening h1')).toBeVisible();
  await expect(page.locator('.opening__lower a')).toHaveAttribute('href','#uygulamalar');
- await page.locator('.opening').screenshot({path:`../../outputs/polished-opening-${width}.png`,animations:'disabled'});
+ await page.locator('.opening').screenshot({path:`test-results/visual/polished-opening-${width}.png`,animations:'disabled'});
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
 

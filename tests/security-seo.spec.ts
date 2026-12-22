@@ -68,3 +68,21 @@ test('public contact text survives CDN delivery and language changes', async ({r
  await expect(page.locator('html')).toHaveAttribute('lang', 'tr');
  expect(errors).toEqual([]);
 });
+
+test('product schemas, store links and support destinations agree', async ({ request }) => {
+ for (const app of apps) {
+  const path = '/apps/' + app.slug;
+  const html = await (await request.get(path)).text();
+  const raw = html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)?.[1];
+  expect(raw, path).toBeTruthy();
+  const [product, breadcrumb] = JSON.parse(raw!)['@graph'];
+  expect(product.url).toBe('https://saybir.net' + path);
+  expect(breadcrumb.itemListElement.at(-1).item).toBe(product.url);
+  expect(product.installUrl).toBe(app.appStoreUrl);
+  expect(html).toContain('href="' + path + '/support"');
+  if (app.appStoreUrl) {
+   expect(html).toContain('href="' + app.appStoreUrl + '"');
+   expect(html).toContain('app-id=' + app.appStoreUrl.match(/id(\d+)/)![1]);
+  }
+ }
+});

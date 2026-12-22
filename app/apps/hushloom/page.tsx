@@ -1,3 +1,4 @@
+import AppSchema from "@/components/AppSchema";
 import { appMetadata } from "@/data/seo";
 import PageTitle from "@/components/PageTitle";
 import Text from "@/components/Text";
@@ -20,6 +21,7 @@ export default function HushloomPage() {
       </nav>
 
       <PageTitle title="Hushloom"/><main className={styles.main}>
+      <AppSchema slug="hushloom" />
         <section className={styles.hero} style={{"--accent":"78 119 255"} as React.CSSProperties}>
           <img className={styles.icon} src="/apps/hushloom.png" alt="Hushloom" />
           <div>
