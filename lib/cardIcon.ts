@@ -4,3 +4,10 @@ export function cardIcon(src: string) {
   const name = src.match(/^\/apps\/([^/]+)\.png$/)?.[1];
   return name && variants.has(name) ? `/icons-450/${name}.webp` : src;
 }
+
+// Keep small artwork on the cached WebP and reserve originals for larger displays.
+export function artworkSources(src: string, sizes: string) {
+  const small = cardIcon(src);
+  const width = /\/(bold-block-arcade|melodymap|refrefref)\.png$/.test(src) ? 512 : 1024;
+  return small === src ? { src } : { src, srcSet: `${small} 450w, ${src} ${width}w`, sizes };
+}

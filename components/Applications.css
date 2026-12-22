@@ -36,3 +36,10 @@ html[data-theme=light] .artwork-light{opacity:.5}html[data-theme=light] .artwork
 @keyframes emblem-drift{0%,100%{transform:translateY(0) rotateY(-12deg) rotateX(5deg) rotateZ(-5deg)}50%{transform:translateY(-13px) rotateY(5deg) rotateX(-2deg) rotateZ(2deg)}}
 @media(max-width:800px){.product-artwork{inset:95px 0 auto;height:370px}.artwork-emblem{width:clamp(150px,46vw,220px)}.artwork-wordmark{font-size:105px;left:8%;top:47%;opacity:.5}.artwork-orbit{width:82%;left:9%}.artwork-horizon{bottom:9%}.work-edition{display:none}.work-caption{max-width:none;bottom:210px}.work-stage .work-caption h2{font-size:clamp(38px,11vw,62px)}.work-description p{font-size:13px}.work-actions a{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.work-scene,.artwork-emblem{animation:none}.artwork-composition{transform:none;will-change:auto}}
+.product-artwork .light-field{color:rgb(var(--product-accent));inset:-12% -15%;width:130%;height:124%}
+.artwork-emblem{border-radius:23%}
+.artwork-emblem:before{z-index:1}
+@media(min-width:1650px){.artwork-emblem{width:min(23vw,740px)}.work-stage .work-caption h2{font-size:min(6.6vw,230px)}.work-caption{bottom:22%}.work-description p{font-size:1.05vw;max-width:25em}.work-actions a,.work-toolbar button,.work-toolbar,.work-category,.work-edition span,.work-selector span{font-size:.85vw}.work-filmstrip img{width:2.7vw;height:2.7vw}.work-filmstrip{bottom:4vh}.work-selector{bottom:19vh}.work-edition{top:14vh}.work-toolbar{top:4vh}.work-edition b{font-size:3.4vw}}
+@media(prefers-reduced-motion:no-preference){.work-scene{animation:camera-in 1.45s cubic-bezier(.16,.8,.24,1) both}.artwork-wordmark{animation:word-enter 1.8s cubic-bezier(.16,.8,.24,1) both}}
+@keyframes camera-in{from{opacity:0;transform:scale(1.32) translateX(4%)}}
+@keyframes word-enter{from{opacity:0;translate:-12% 0}}

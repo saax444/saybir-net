@@ -1,19 +1,76 @@
 "use client";
-import { cardIcon } from "@/lib/cardIcon";
-import Image from "next/image";
-import { useEffect, useRef } from "react";
-import { apps } from "@/data/apps";
+import { useEffect, useRef, useState } from "react";
+import { getApp } from "@/data/apps";
 import { useSitePreferences } from "./SitePreferences";
+import { artworkSources } from "@/lib/cardIcon";
+import LightField from "./LightField";
 import "./Hero.css";
-const featured=["hushloom","kedilik","velomate","hilock","yemekolay","susadim","tartarot","vibelens","history"];
-export default function Hero(){
- const {lang}=useSitePreferences();const tr=lang==="tr";const root=useRef<HTMLElement>(null);
- useEffect(()=>{let frame=0;const media=matchMedia('(prefers-reduced-motion: reduce)');const update=()=>{frame=0;const el=root.current;if(el)el.style.setProperty('--hero-scroll',String(media.matches?0:Math.min(1,Math.max(0,-el.getBoundingClientRect().top/innerHeight))))};const scroll=()=>{if(!frame)frame=requestAnimationFrame(update)};addEventListener('scroll',scroll,{passive:true});return()=>{removeEventListener('scroll',scroll);cancelAnimationFrame(frame)}},[]);
- return <section className="opening" id="top" ref={root}>
-  <div className="opening__ambient" aria-hidden="true"/>
-  <div className="opening__intro"><span><i/> {tr?"BAĞIMSIZ TASARIM & YAZILIM":"INDEPENDENT DESIGN & SOFTWARE"}</span><span>VOL. 01 / {apps.length} {tr?"UYGULAMA":"APPS"}</span></div>
-  <div className="opening__headline"><p className="opening__eyebrow">SAYBIR STUDIO — 01</p><h1>{tr?<>Bir fikir.<br/>Bir başka<br/><em>dünya.</em></>:<>One idea.<br/>Another<br/><em>world.</em></>}</h1><div className="opening__lower"><p>{tr?"Hayatın içinden fikirleri, kendi dünyası olan dijital deneyimlere dönüştürüyorum.":"Turning ideas from everyday life into digital experiences with a world of their own."}</p><a href="#uygulamalar"><span>{tr?"Dünyaları keşfet":"Explore the worlds"}</span><b>↘</b></a></div></div>
-  <div className="opening__gallery" aria-label={tr?"Uygulama koleksiyonu":"App collection"}><div className="opening__orbit">{featured.map((slug,i)=>{const app=apps.find(a=>a.slug===slug)!;return <a className={`opening__tile opening__tile--${i}`} href={`#story-${slug}`} key={slug} aria-label={app.name}><Image src={cardIcon(app.image)} alt="" width={256} height={256} priority={i<5} sizes="(max-width:700px) 25vw,15vw"/><span>{app.name}<b>↗</b></span></a>})}</div></div>
-  <div className="opening__footer"><span>{String(apps.length).padStart(2,'0')} {tr?"UYGULAMA. TEK BİR BAKIŞ AÇISI.":"APPS. ONE INDEPENDENT PERSPECTIVE."}</span><span>iOS / macOS / Android</span><a href="#uygulamalar">{tr?"KAYDIR":"SCROLL"} <b>↓</b></a></div>
- </section>
+
+const featured = ["hushloom","kedilik","velomate","hilock","yemekolay","susadim","tartarot","vibelens","history"].map(slug => getApp(slug)!);
+
+export default function Hero() {
+  const { lang } = useSitePreferences();
+  const tr = lang === "tr";
+  const root = useRef<HTMLElement>(null);
+  const [paused, setPaused] = useState(false);
+  useEffect(() => {
+    const el = root.current!;
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+    let frame = 0, x = 0, y = 0;
+    function draw() {
+      frame = 0;
+      if (paused || reduced.matches) return;
+      const progress = Math.min(1, Math.max(0, -el.getBoundingClientRect().top / el.offsetHeight));
+      el.style.setProperty("--pan", x * 21 + "px");
+      el.style.setProperty("--lift", y * 18 + progress * 110 + "px");
+      el.style.setProperty("--roll", progress * 12 + "deg");
+    }
+    function queue() { if (!frame) frame = requestAnimationFrame(draw); }
+    function move(e: PointerEvent) {
+      if (e.pointerType !== "mouse") return;
+      x = e.clientX / innerWidth - .5;
+      y = e.clientY / innerHeight - .5;
+      queue();
+    }
+    const observer = new IntersectionObserver(([entry]) => {
+      el.toggleAttribute("data-offscreen", !entry.isIntersecting);
+    });
+    observer.observe(el);
+    el.addEventListener("pointermove", move);
+    window.addEventListener("scroll", queue, { passive: true });
+    draw();
+    return () => {
+      observer.disconnect();
+      el.removeEventListener("pointermove", move);
+      window.removeEventListener("scroll", queue);
+      cancelAnimationFrame(frame);
+    };
+  }, [paused]);
+
+  const lines = tr ? ["Bir fikir.", "Bir başka", "dünya."] : ["One idea.", "Another", "world."];
+  return <section className="opening" id="top" ref={root} data-paused={paused}>
+    <div className="opening__headline">
+      <p className="opening__eyebrow">{tr ? "Bağımsız yazılım stüdyosu" : "Independent software studio"}</p>
+      <h1>{lines.map((line, i) => <span key={i}><strong>{line}</strong>{i < 2 && " "}</span>)}</h1>
+      <div className="opening__lower">
+        <p>{tr ? "Hayatın içinden fikirleri, kendi dünyası olan dijital deneyimlere dönüştürüyorum." : "Turning ideas from everyday life into digital experiences with a world of their own."}</p>
+        <a href="#uygulamalar">{tr ? "Dünyaları keşfet" : "Explore the worlds"} <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <div className="opening__gallery">
+      <div className="opening__orbit">
+        <div className="planet" aria-hidden="true" />
+        <LightField />
+        {featured.map((app,i) => <a className={`opening__tile opening__tile--${i}`} href={`#story-${app.slug}`} key={app.slug} aria-label={app.name}>
+          <span><img {...artworkSources(app.image, i ? "(max-width: 720px) 19vw, 11vw" : "(max-width: 720px) 37vw, 21vw")} alt="" width={1024} height={1024} fetchPriority={i ? "auto" : "high"} /></span>
+        </a>)}
+      </div>
+    </div>
+    <button className="opening__pause" type="button" aria-pressed={paused} onClick={() => setPaused(!paused)}
+      aria-label={tr ? "Açılış animasyonunu aç veya kapat" : "Toggle opening animation"}>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d={paused ? "M4 2L14 8L4 14Z" : "M4 2h3v12H4zM10 2h3v12h-3z"}/>
+      </svg>
+    </button>
+  </section>;
 }

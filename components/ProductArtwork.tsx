@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, type CSSProperties } from "react";
-import Image from "next/image";
+import { artworkSources } from "@/lib/cardIcon";
+import LightField from "./LightField";
 import { apps } from "@/data/apps";
 
 export default function ProductArtwork({slug,paused}:{slug:string;paused:boolean}) {
@@ -22,8 +23,8 @@ export default function ProductArtwork({slug,paused}:{slug:string;paused:boolean
   <div className="artwork-light" aria-hidden="true"/>
   <div className="artwork-wordmark" aria-hidden="true">{app.name}</div>
   <div className="artwork-composition">
-   <div className="artwork-orbit" aria-hidden="true"/>
-   <div className="artwork-identity"><div className="artwork-emblem"><Image src={app.image} alt={app.name} width={512} height={512} sizes="(max-width:800px) 46vw, 23vw" loading="eager"/></div></div>
+   <LightField />
+   <div className="artwork-identity"><div className="artwork-emblem"><img {...artworkSources(app.image, "(max-width: 800px) 46vw, 23vw")} alt={app.name} width={1024} height={1024} loading="eager"/></div></div>
    <div className="artwork-horizon" aria-hidden="true"/>
   </div>
  </div>
