@@ -82,7 +82,7 @@ export const apps: AppInfo[] = [
     description:
       "Ruh halinize ve tercihlerinize göre film, dizi ve kitap önerileri keşfedin.",
     status: "App Store’da",
-    version: "1.1",
+    version: "1.2.1",
     appStoreUrl:
       "https://apps.apple.com/tr/app/ne-se%C3%A7sem/id6799610934",
   },
