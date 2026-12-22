@@ -59,3 +59,8 @@ html[data-theme="light"] .product-gallery img{filter:grayscale(1)}
 .product-gallery--carsave-ai figure:last-child img {aspect-ratio:720 / 930;object-position:50% 48%}
 .product-gallery--ne-secsem img {aspect-ratio:720 / 1380;object-fit:cover;object-position:top}
 .daily-example li > span {color:var(--muted);font-variant-numeric:tabular-nums}
+.product-gallery--kedilik figure:not(:nth-child(2)) img {
+  aspect-ratio: 720 / 1300;
+  object-fit: cover;
+  object-position: top;
+}

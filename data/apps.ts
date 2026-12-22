@@ -178,9 +178,9 @@ export const apps: AppInfo[] = [
     accent: "255 123 90",
     category: "Yaşam",
     description:
-      "Kedinizin sağlık, bakım ve önemli kayıtlarını düzenli biçimde takip edin.",
+      "Kedinizin bakım planını, aşı kayıtlarını ve mama stoklarını takip edin.",
     status: "App Store’da",
-    version: "1.0.2",
+    version: "1.1.1",
     appStoreUrl:
       "https://apps.apple.com/tr/app/kedilik/id6792054901",
   },
@@ -232,7 +232,7 @@ export const apps: AppInfo[] = [
     accent: "38 219 255",
     category: "Sağlık ve Fitness",
     description:
-      "Günlük su hedefinizi takip edin ve düzenli içme alışkanlığı oluşturun.",
+      "İçtiğiniz suyu kaydedin, hatırlatıcıları ayarlayın ve haftalık ilerlemenizi görün.",
     status: "App Store’da",
     version: "1.0.1",
     appStoreUrl:

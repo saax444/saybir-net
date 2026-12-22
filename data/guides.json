@@ -390,5 +390,61 @@
         "body": "Önerilen parçayı dinlemek için desteklenen müzik servislerinden birini seç. Melody Map seni o servise yönlendirir. Uygulama içinde şarkı çalma veya indirme özelliği yoktur."
       }
     ]
+  },
+  "kedilik": {
+    "title": "Kedilik ile Kedi Bakımı ve Aşı Takibi",
+    "h1": "Kedinin günlük bakımını ve veteriner kayıtlarını takip et",
+    "description": "Kedilik ile mama ve su görevlerini işaretle, yedi günlük bakım planını gör. Aşı, kilo ve veteriner kayıtlarını tek yerde düzenle.",
+    "heading": "Günlük kedi bakım planı nasıl hazırlanır?",
+    "steps": [
+      {
+        "label": "Kedinin profilini oluştur",
+        "body": "Kedilerim bölümünde kedini ekle. Birden fazla profilin varsa bakım eklemeden önce ilgili kediyi seç."
+      },
+      {
+        "label": "Mama ve su görevlerini ekle",
+        "body": "Bakım Ekle ekranında Mama veya Su değişimi seçeneğini kullan. Gün içinde yaptığın işleri Bugün ekranında işaretle."
+      },
+      {
+        "label": "Bugün hangi bakım kaldı?",
+        "body": "Örnek planda su değişimi ve iki mama görevi tamamlanmış. Dört görevden üçü bittiği için ilerleme %75. Sırada oyun zamanı var. Yaklaşan işler için önündeki yedi günün planına bakabilirsin."
+      },
+      {
+        "label": "Aşı ve veteriner kayıtlarını nasıl düzenlersin?",
+        "body": "Aşı kayıtlarını ve veteriner randevularını kedinin profiline ekle. Tarihli kilo ölçümlerini kaydederek değişimleri sağlık geçmişinden inceleyebilirsin."
+      },
+      {
+        "label": "Mama ve kum stoklarını nasıl takip edersin?",
+        "body": "Mama ve kum miktarlarını stoklarına kaydet. Alışverişten önce kalan miktarları kontrol et. Kedilik Premium ayrıca belge kasası, sınırsız kedi profili ve bakım araç takımları sunar."
+      }
+    ]
+  },
+  "susadim": {
+    "title": "Susadım ile Günlük Su Takibi ve Hatırlatıcılar",
+    "h1": "İçtiğin suyu kaydet, günlük ilerlemeni gör",
+    "description": "Susadım ile içtiğin suyu tek dokunuşla kaydet. Hatırlatma aralığını ve sessiz saatleri ayarla, haftalık istatistiklerini incele.",
+    "heading": "Günlük su takibi nasıl yapılır?",
+    "steps": [
+      {
+        "label": "Kendi hedefini belirle",
+        "body": "Ayarlar bölümündeki Su hedefi alanında günlük hedefini seç. Bugün ekranında kaydettiğin toplamı ve hedefine kalan miktarı birlikte görebilirsin."
+      },
+      {
+        "label": "İçtiğin miktarı ekle",
+        "body": "Örneğin 250 ml su içtiysen miktar seçeneklerinden 250 ml’yi seç ve kaydı ekle. Önceki toplamın 500 ml ise yeni toplamın 750 ml olur."
+      },
+      {
+        "label": "Haftalık istatistiklerini incele",
+        "body": "İstatistikler bölümünde son yedi günün toplamını ve günlük ortalamanı karşılaştır. Haftalık grafikte hangi günlerde kayıt yaptığını görebilirsin."
+      },
+      {
+        "label": "Su içme hatırlatıcısı nasıl ayarlanır?",
+        "body": "Ayarlar bölümünde su hatırlatmalarını aç ve bildirim aralığını seç. Bildirim almak istemediğin zamanlar için sessiz saatlerin başlangıcını ve bitişini ayarla."
+      },
+      {
+        "label": "Ana ekrandan ilerlememi görebilir miyim?",
+        "body": "Susadım araç takımını ana ekranına ekleyerek günlük ilerlemene göz atabilirsin. Apple Sağlık bağlantısı isteğe bağlıdır. Bağlantı tercihlerini Ayarlar bölümünden yönetebilirsin."
+      }
+    ]
   }
 }

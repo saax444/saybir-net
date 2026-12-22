@@ -53,6 +53,14 @@ const captions: Record<string, {tr: string[], en: string[]}> = {
     tr: ["Hard Rock Essentials ve Metal Discovery listeleri ile müzik servisi seçenekleri"],
     en: ["Hard Rock Essentials and Metal Discovery playlists with music service options"],
   },
+  kedilik: {
+    tr: ["Tamamlanan mama ve su görevleri ile bekleyen oyun zamanı", "Veteriner, ilaç ve günlük bakım seçenekleri", "Takvimde aylık bakım geçmişi"],
+    en: ["Completed feeding and water tasks with playtime still pending", "Vet, medication and daily care options", "Monthly care history on the calendar"],
+  },
+  susadim: {
+    tr: ["Günlük su hedefi ve miktar seçenekleri", "Hatırlatma aralığı ve sessiz saat ayarları", "Son yedi günün su kayıtları ve günlük ortalama"],
+    en: ["Daily water goal and serving sizes", "Reminder interval and quiet hours", "Water entries and daily average for the past seven days"],
+  },
   hilock: {
     tr: ["Altı haneli PIN ve biyometrik giriş", "Hatalı PIN denemesi sınırı ve bekleme süresi ayarları"],
     en: ["Six-digit PIN and biometric sign-in", "Failed PIN attempt limit and lockout duration settings"],
