@@ -5,6 +5,14 @@ import { useSitePreferences } from "./SitePreferences";
 import "./ProductGallery.css";
 
 const captions: Record<string, {tr: string[], en: string[]}> = {
+  "ezan-vakti": {
+    tr: ["İkindiye kalan süre, güneş ve akşam vakitleri", "Kıble yönünü gösteren pusula", "Yakındaki camiler, zekât hesaplayıcı ve zikirmatik"],
+    en: ["Countdown to Asr, sunrise and Maghrib times", "Compass showing the Qibla direction", "Nearby mosques, zakat calculator and prayer counter"],
+  },
+  vibelens: {
+    tr: ["Örnek analiz sonucu ve mesajlardaki iletişim ipuçları", "Sohbet ekran görüntüsü seçimi ve analiz adımları"],
+    en: ["Sample analysis and communication cues in messages", "Selecting a chat screenshot and reviewing the analysis steps"],
+  },
   hilock: {
     tr: ["Altı haneli PIN ve biyometrik giriş", "Hatalı PIN denemesi sınırı ve bekleme süresi ayarları"],
     en: ["Six-digit PIN and biometric sign-in", "Failed PIN attempt limit and lockout duration settings"],

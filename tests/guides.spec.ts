@@ -3,7 +3,7 @@ import guides from "../data/guides.json";
 import screens from "../data/product-screens.json";
 import { getApp } from "../data/apps";
 
-for (const slug of ["hilock", "retro-snake"] as const) {
+for (const slug of Object.keys(guides) as Array<keyof typeof guides>) {
   test(`product guide and images agree with catalog: ${slug}`, async ({page}) => {
     const app = getApp(slug)!;
     const guide = guides[slug];

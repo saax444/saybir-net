@@ -16,7 +16,7 @@ export default function AppSchema({ slug }: { slug: string }) {
         description: getGuide(slug)?.description ?? app.description,
         url,
         image: new URL(app.image, siteUrl).href,
-        operatingSystem: slug === "hilock" ? "iOS, iPadOS, macOS" : "iOS",
+        operatingSystem: slug === "hilock" ? "iOS, iPadOS, macOS" : slug === "ezan-vakti" ? "iOS, iPadOS" : "iOS",
         softwareVersion: app.version,
         installUrl: app.appStoreUrl,
       },

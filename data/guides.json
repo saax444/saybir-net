@@ -54,5 +54,61 @@
         "body": "Evet. Ana menüden antrenmanı seçerek can harcamadan dönüşleri çalışabilir ve iki kontrol yöntemini deneyebilirsin."
       }
     ]
+  },
+  "ezan-vakti": {
+    "title": "Ezan Vakti ile Namaz Vakitleri ve Kıble Yönü",
+    "h1": "Ezan Vakti ile namaz vakitlerini takip et",
+    "description": "Konumuna göre günlük namaz vakitlerini ve sıradaki vakte kalan süreyi gör. iPhone kilit ekranına vakitleri eklemeyi ve kıble pusulasını kullanmayı öğren.",
+    "heading": "Günlük namaz vakitleri nasıl takip edilir?",
+    "steps": [
+      {
+        "label": "Konumunu kontrol et",
+        "body": "Vakitler ekranında görünen şehir ve ilçeyi kontrol et. Seyahat ettiğinde, saatleri okumadan önce konumun güncellendiğinden emin ol."
+      },
+      {
+        "label": "Sıradaki vakte ne kadar kaldı?",
+        "body": "Geri sayım, sıradaki vakte kalan süreyi gösterir. Günün diğer saatlerini karşılaştırmak için aynı ekrandaki vakit listesine bak."
+      },
+      {
+        "label": "Kilit ekranına namaz vakti widget’ı ekle",
+        "body": "iPhone’da kilit ekranını basılı tut. Özelleştir’i, ardından Kilitli Ekran’ı seç. Saatin altındaki araç takımı alanına dokun, Ezan Vakti’ni seç ve Bitti’ye dokun."
+      },
+      {
+        "label": "Kıble yönü nasıl bulunur?",
+        "body": "Kıble sekmesini aç. Telefonu düz tut ve pusuladaki kıble işaretine doğru dön. Yön kararsızsa metal eşyalardan ve mıknatıslardan uzaklaşıp tekrar kontrol et."
+      },
+      {
+        "label": "Yakındaki camiler nerede gösterilir?",
+        "body": "Yardımcı Araçlar bölümünde Yakındaki Camiler’i aç. Haritadan bir cami seçerek Apple Haritalar’da yol tarifi alabilirsin."
+      }
+    ]
+  },
+  "vibelens": {
+    "title": "VibeLens ile Sohbet Ekran Görüntüsü Analizi",
+    "h1": "VibeLens ile mesajlardaki iletişim ipuçlarını keşfet",
+    "description": "Bir sohbet ekran görüntüsü seç. VibeLens’in iPhone’da yaptığı mesaj analizinde soruları, sıcak ifadeleri ve mesafeli dili nasıl özetlediğini keşfet.",
+    "heading": "Sohbet analizi nasıl yapılır?",
+    "steps": [
+      {
+        "label": "Profilini oluştur",
+        "body": "İlişki profilini oluşturmak için yedi kısa soruyu yanıtla."
+      },
+      {
+        "label": "Ekran görüntünü seç",
+        "body": "Ekran Görüntüsü Seç düğmesine dokun. Yalnızca incelemek istediğin mesajların göründüğü bir kare seç. İsimleri ve iletişim bilgilerini önceden gizleyebilirsin."
+      },
+      {
+        "label": "İletişim özetini incele",
+        "body": "Özette soru kullanımı, sıcak ifadeler ve mesafeli ifadeler ayrı ayrı gösterilir. Puanı yorumlarken konuşmanın ekrana sığmayan kısmını da hesaba kat."
+      },
+      {
+        "label": "Bir mesajı bağlamıyla nasıl okursun?",
+        "body": "Kurgusal bir örnek düşün. “Yarın görüşelim mi?” mesajına “Olur, saat kaçta?” yanıtı geliyor. Kısa yanıttaki soru, planı netleştirmeye yarıyor. Tek başına mesajın uzunluğundan kişinin niyetini çıkaramazsın."
+      },
+      {
+        "label": "Ekran görüntüsü nerede analiz edilir?",
+        "body": "VibeLens seçtiğin görseli cihazında analiz eder. Hesap ve diğer verilerin nasıl işlendiğini gizlilik sayfasında inceleyebilirsin. Özet, kişisel değerlendirme içindir ve tanı koymaz."
+      }
+    ]
   }
 }

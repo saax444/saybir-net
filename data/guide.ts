@@ -1,5 +1,5 @@
 import guides from "./guides.json";
 
 export function getGuide(slug: string) {
-  return slug === "hilock" || slug === "retro-snake" ? guides[slug] : undefined;
+  return Object.prototype.hasOwnProperty.call(guides, slug) ? guides[slug as keyof typeof guides] : undefined;
 }
