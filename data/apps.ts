@@ -94,7 +94,7 @@ export const apps: AppInfo[] = [
     accent: "18 129 111",
     category: "Araçlar",
     description:
-      "Araç bilgilerini, bakım kayıtlarını ve ilgili belgeleri tek merkezde düzenleyin.",
+      "Araç bakımını, yakıt giderlerini, sigorta ve muayene tarihlerini takip edin.",
     status: "App Store’da",
     version: "1.0",
     appStoreUrl:
@@ -206,7 +206,7 @@ export const apps: AppInfo[] = [
     accent: "139 83 255",
     category: "Verimlilik",
     description:
-      "Ertelemeyi bırakın, küçük adımlarla görevlerinizi harekete dönüştürün.",
+      "Günlük görevlerinizi planlayın, rutinler oluşturun ve hatırlatıcı kurun.",
     status: "App Store’da",
     version: "1.0.2",
     appStoreUrl:

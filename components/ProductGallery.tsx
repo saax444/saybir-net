@@ -37,6 +37,14 @@ const captions: Record<string, {tr: string[], en: string[]}> = {
     tr: ["Sonsuz modda renkli bloklarla 250 puanlık oyun", "Bölüm yolculuğu ve açılan ilk bölüm", "Bölüm ve sonsuz mod seçenekleri"],
     en: ["Colourful blocks and a score of 250 in endless mode", "Level map with the first level unlocked", "Level and endless mode options"],
   },
+  "usenme-yap": {
+    tr: ["Bugün ekranında yaşam paketleri, ilerleme ve odak oturumu"],
+    en: ["Lifestyle packs, progress and focus session on Today"],
+  },
+  "carsave-ai": {
+    tr: ["Araç profili ve yaklaşan bakım", "Aylık bakım planı ve kayıt ekleme", "Sigorta, muayene ve MTV tarihleri"],
+    en: ["Vehicle profile and upcoming service", "Monthly maintenance plan and new entry button", "Insurance, inspection and motor vehicle tax dates"],
+  },
   hilock: {
     tr: ["Altı haneli PIN ve biyometrik giriş", "Hatalı PIN denemesi sınırı ve bekleme süresi ayarları"],
     en: ["Six-digit PIN and biometric sign-in", "Failed PIN attempt limit and lockout duration settings"],
@@ -54,6 +62,16 @@ export default function ProductGallery({ slug, name }: { slug: string; name: str
   if (!images.length) return null;
   return <section className={`product-gallery product-gallery--${slug}`} aria-label={lang === "tr" ? "Uygulama ekranları" : "App screenshots"}>
     <div className="product-gallery__heading"><span>01 — {lang === "tr" ? "DENEYİM" : "THE EXPERIENCE"}</span><h2>{labels ? name + (lang === "tr" ? " ekranları" : " screenshots") : lang === "tr" ? "Her ayrıntısıyla." : "Every detail considered."}</h2><p>{lang === "tr" ? "Uygulamanın içinden gerçek ekranlar." : "Real screens from inside the app."}</p></div>
-    <div className="product-gallery__screens">{images.map((src,i)=><figure key={i}><Image src={src} alt={labels ? `${name} — ${labels[i]}` : `${name} — ${lang === "tr" ? "ekran" : "screen"} ${i+1}`} width={960} height={2078} sizes="(max-width: 700px) 65vw, 27vw"/><figcaption>0{i+1} / {labels?.[i] ?? name}</figcaption></figure>)}</div>
+    <div className="product-gallery__screens">{images.map((src,i)=><figure key={i}><Image src={src} alt={labels ? `${name} — ${labels[i]}` : `${name} — ${lang === "tr" ? "ekran" : "screen"} ${i+1}`} width={960} height={2078} sizes="(max-width: 700px) 65vw, 27vw"/><figcaption>0{i+1} / {labels?.[i] ?? name}</figcaption></figure>)}
+      {slug === "usenme-yap" && <aside className="daily-example">
+        <small>{lang === "tr" ? "ÖRNEK PLAN" : "SAMPLE PLAN"}</small>
+        <h3>{lang === "tr" ? "Pazar akşamı" : "Sunday evening"}</h3>
+        <ol>
+          <li><time>19:00</time>{lang === "tr" ? "Masadaki beş eşyayı kaldır" : "Put away five things on the desk"}</li>
+          <li><time>19:05</time>{lang === "tr" ? "Yarın için çantanı hazırla" : "Pack your bag for tomorrow"}</li>
+          <li><time>19:10</time>{lang === "tr" ? "Pazartesinin ilk işini seç" : "Choose the first task for Monday"}</li>
+        </ol>
+      </aside>}
+    </div>
   </section>;
 }

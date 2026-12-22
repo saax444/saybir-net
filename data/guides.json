@@ -278,5 +278,61 @@
         "body": "Evet. Bold Block Arcade’i internet bağlantısı olmadan da oynayabilirsin."
       }
     ]
+  },
+  "usenme-yap": {
+    "title": "Üşenme Yap ile Günlük Plan ve Görev Takibi",
+    "h1": "Bugün hangi küçük adımla başlayacaksın?",
+    "description": "Üşenme Yap ile günlük görevlerini planla, tekrarlayan rutinler ve özel günler için hatırlatıcı kur. Sıradaki işini ana ekranında gör.",
+    "heading": "Ertelediğin bir işi nasıl planlarsın?",
+    "steps": [
+      {
+        "label": "İlk adımı belirle",
+        "body": "“Evi düzenle” gibi geniş bir hedefi tek seferde bitirmeye çalışmak zor olabilir. Bugün ekranındaki artı düğmesine dokun ve “Masadaki beş eşyayı kaldır” gibi bitirebileceğin bir görev ekle."
+      },
+      {
+        "label": "Takvimden gün seç",
+        "body": "Görevi yapmak istediğin günü seç. Örneğin akşam yemeğinden sonra başlamak için saat 19.00’a bir hatırlatıcı kur."
+      },
+      {
+        "label": "Tamamladığın işi işaretle",
+        "body": "Beş eşyayı kaldırınca görevi tamamlandı olarak işaretle. Bugün ekranındaki ilerleme bölümünden kaç işin kaldığını görebilirsin."
+      },
+      {
+        "label": "Tekrarlayan görevler nasıl oluşturulur?",
+        "body": "Her pazar masanı düzenlemek istiyorsan haftalık bir rutin oluştur. Doğum günleri ve yıl dönümleri için Özel günler bölümünden hatırlatıcı ekleyebilirsin."
+      },
+      {
+        "label": "Sıradaki görevi ana ekranda nasıl görürsün?",
+        "body": "iPhone veya iPad ana ekranına Üşenme Yap araç takımını ekle. Böylece uygulamayı açmadan sıradaki görevlerine göz atabilirsin."
+      }
+    ]
+  },
+  "carsave-ai": {
+    "title": "CarSave AI ile Araç Bakım ve Masraf Takibi",
+    "h1": "Bakım geçmişini ve yaklaşan tarihleri takip et",
+    "description": "CarSave AI ile aracının bakım kayıtlarını, kilometre bilgilerini ve yakıt giderlerini tek yerde izle. Sigorta ve muayene tarihleri için hatırlatıcı oluştur.",
+    "heading": "Araç bakım kaydı nasıl tutulur?",
+    "steps": [
+      {
+        "label": "Aracını seç ve kilometreyi güncelle",
+        "body": "Birden fazla aracın varsa önce doğru profili seç. Örneğin servis belgesinde 45.000 km yazıyorsa ana sayfadaki Yeni kilometre gir seçeneğiyle bu değeri kaydet."
+      },
+      {
+        "label": "Servis ziyaretini kaydet",
+        "body": "Bakımlar ekranındaki artı düğmesini kullanarak yapılan işlemi ekle. Örneğin yağ değişimini kaydettikten sonra Geçmiş bölümünde kontrol et."
+      },
+      {
+        "label": "Masrafı ve yakıt giderlerini izle",
+        "body": "Servis için ödediğin tutarı giderlerine ekle. Yakıt alımlarını da kaydederek yakıt geçmişini ve ana sayfadaki aylık harcama toplamını inceleyebilirsin."
+      },
+      {
+        "label": "Sigorta ve muayene tarihleri nasıl takip edilir?",
+        "body": "Sigortanın bitiş tarihini ve bir sonraki muayene tarihini kaydet. Hatırlatıcıları etkinleştir ve ana sayfadan kalan günleri kontrol et. MTV ödeme tarihini de ayrıca takip edebilirsin."
+      },
+      {
+        "label": "Araç sağlık puanı neyi gösterir?",
+        "body": "Puan, girdiğin bakım, kilometre, lastik ve sıvı kayıtlarına göre hesaplanır. Aracın mekanik durumunu doğrudan ölçmez."
+      }
+    ]
   }
 }
