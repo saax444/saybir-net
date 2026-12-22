@@ -1,3 +1,4 @@
+import { apps } from "@/data/apps";
 import Analytics from "@/components/Analytics";
 import type { Metadata } from "next";
 import "./globals.css";
@@ -14,7 +15,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="tr">
-      <body>{children}<Analytics /></body>
+      <body>{children}<Analytics slugs={apps.filter(app => app.appStoreUrl).map(app => app.slug)} /></body>
     </html>
   );
 }
