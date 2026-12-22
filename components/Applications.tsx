@@ -17,9 +17,20 @@ export default function Applications(){
  const section=useRef<HTMLElement>(null),filmstrip=useRef<HTMLDivElement>(null),indexButton=useRef<HTMLButtonElement>(null);
  const app=apps[active];
  const[ready,setReady]=useState(false);
- useEffect(()=>{const el=section.current;if(!el)return;const observer=new IntersectionObserver(([entry])=>{if(entry.isIntersecting){setReady(true);observer.disconnect()}},{rootMargin:"300px"});observer.observe(el);return()=>observer.disconnect()},[]);
+ const [visible, setVisible] = useState(false);
+ useEffect(() => {
+   const stage = section.current?.querySelector(".work-stage");
+   if (!stage) return;
+   const observer = new IntersectionObserver(([entry]) => {
+     const inView = entry.intersectionRatio > 0;
+     if (inView) setReady(true);
+     setVisible(inView);
+   }, { threshold: [0, .001] });
+   observer.observe(stage);
+   return () => observer.disconnect();
+ }, []);
  useEffect(()=>{const hash=()=>{const slug=location.hash.replace("#story-","");const i=apps.findIndex(a=>a.slug===slug);if(i>=0){setActive(i);setIndexOpen(false);section.current?.scrollIntoView({behavior:"instant"})}};hash();addEventListener("hashchange",hash);return()=>removeEventListener("hashchange",hash)},[]);
- useEffect(()=>{const strip=filmstrip.current;const item=strip?.children[active] as HTMLElement|undefined;if(strip&&item)strip.scrollTo({left:item.offsetLeft-strip.clientWidth/2+item.clientWidth/2,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})},[active]);
+ useEffect(()=>{const strip=filmstrip.current;const item=strip?.children[active] as HTMLElement|undefined;if(strip&&item)strip.scrollTo({left:item.offsetLeft-strip.clientWidth/2+item.clientWidth/2,behavior:paused||matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})},[active,paused]);
  function choose(i:number){const next=(i+apps.length)%apps.length;setActive(next);setIndexOpen(false);if(indexOpen)indexButton.current?.focus();history.replaceState(null,"",`#story-${apps[next].slug}`)}
  useEffect(()=>{
    if(!indexOpen)return;
@@ -33,8 +44,8 @@ export default function Applications(){
  },[indexOpen]);
  return <section className="work-theatre" id="uygulamalar" ref={section} aria-label={tr?"Uygulama deneyimleri":"App experiences"}>
   <div className="work-stage" data-paused={paused}>
-   <div className="work-scene" key={`scene-${app.slug}`}>
-    {ready?<ProductArtwork slug={app.slug} paused={paused||indexOpen}/>:<div className="world-loading"><Image src={cardIcon(app.image)} alt="" width={120} height={120}/></div>}
+   <div className="work-scene">
+    {ready?<ProductArtwork slug={app.slug} paused={paused||indexOpen||!visible}/>:<div className="world-loading"><Image src={cardIcon(app.image)} alt="" width={120} height={120}/></div>}
    </div>
    <div className="work-vignette" aria-hidden="true"/>
    <div className="work-edition" aria-hidden="true"><span>{tr?"UYGULAMALAR":"APPLICATIONS"}</span><b>{String(active+1).padStart(2,"0")}</b><span>SAYBIR STUDIO</span></div>

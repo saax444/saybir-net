@@ -16,16 +16,16 @@ export default function Hero() {
   useEffect(() => {
     const el = root.current!;
     const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-    let frame = 0, x = 0, y = 0;
+    let visible = false, frame = 0, x = 0, y = 0;
     function draw() {
       frame = 0;
-      if (paused || reduced.matches) return;
+      if (!visible || paused || reduced.matches) return;
       const progress = Math.min(1, Math.max(0, -el.getBoundingClientRect().top / el.offsetHeight));
       el.style.setProperty("--pan", x * 21 + "px");
       el.style.setProperty("--lift", y * 18 + progress * 110 + "px");
       el.style.setProperty("--roll", progress * 12 + "deg");
     }
-    function queue() { if (!frame) frame = requestAnimationFrame(draw); }
+    function queue() { if (visible && !paused && !reduced.matches && !frame) frame = requestAnimationFrame(draw); }
     function move(e: PointerEvent) {
       if (e.pointerType !== "mouse") return;
       x = e.clientX / innerWidth - .5;
@@ -33,14 +33,17 @@ export default function Hero() {
       queue();
     }
     const observer = new IntersectionObserver(([entry]) => {
-      el.toggleAttribute("data-offscreen", !entry.isIntersecting);
-    });
+      visible = entry.intersectionRatio > 0;
+      el.toggleAttribute("data-offscreen", !visible);
+      queue();
+    }, { threshold: [0, .001] });
     observer.observe(el);
     el.addEventListener("pointermove", move);
     window.addEventListener("scroll", queue, { passive: true });
-    draw();
+    reduced.addEventListener("change", queue);
     return () => {
       observer.disconnect();
+      reduced.removeEventListener("change", queue);
       el.removeEventListener("pointermove", move);
       window.removeEventListener("scroll", queue);
       cancelAnimationFrame(frame);

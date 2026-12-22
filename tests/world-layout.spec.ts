@@ -46,3 +46,26 @@ test('scroll moves the artwork and pause keeps it still',async({page})=>{
  await page.waitForTimeout(250);
  expect(await canvas.evaluate(el=>getComputedStyle(el).transform)).toBe(paused);
 });
+
+for (const [width, height] of [[320, 640], [390, 844], [1440, 900]]) {
+  test(`visible controls and offscreen motion at ${width}`, async ({ page }) => {
+    await page.setViewportSize({ width, height });
+    await page.emulateMedia({ reducedMotion: 'no-preference' });
+    await page.goto('/#story-velomate');
+    const artwork = page.locator('.product-artwork');
+    await expect(artwork).toHaveAttribute('data-paused', 'false');
+    await expect(page.locator('.work-filmstrip')).toBeInViewport({ ratio: 0.99 });
+    const field = await artwork.locator('.light-field').elementHandle();
+    await page.locator('.work-selector button').last().click();
+    await expect(artwork).not.toHaveAttribute('data-world', 'velomate');
+    expect(await field?.evaluate(el => el.isConnected)).toBe(true);
+    await page.evaluate(() => scrollTo({ top: document.body.scrollHeight, behavior: 'instant' }));
+    await expect(artwork).toHaveAttribute('data-paused', 'true');
+    await expect.poll(() => page.evaluate(() =>
+      document.getAnimations().filter(a => a.playState === 'running' &&
+        a.effect?.getTiming().iterations === Infinity).length
+    )).toBe(0);
+    await page.locator('.work-stage').scrollIntoViewIfNeeded();
+    await expect(artwork).toHaveAttribute('data-paused', 'false');
+  });
+}

@@ -1,4 +1,4 @@
-import { useId } from "react";
+import { memo, useId } from "react";
 
 // Fixed coordinates keep the first frame identical on the server and client.
 const threads = Array.from({ length: 42 }, (_, i) => {
@@ -10,7 +10,7 @@ const threads = Array.from({ length: 42 }, (_, i) => {
   };
 });
 
-export default function LightField() {
+function LightField() {
   const id = useId();
   return <svg className="light-field" viewBox="0 0 1200 1000" fill="none" aria-hidden="true">
     <defs>
@@ -36,3 +36,5 @@ export default function LightField() {
     </g>
   </svg>;
 }
+
+export default memo(LightField);
