@@ -15,7 +15,7 @@ export const apps: AppInfo[] = [
     slug: "retro-snake", name: "Retro Snake", image: "/apps/retro-snake.png",
     accent: "102 213 154", category: "Oyun", version: "1.0",
     description: "10 dünya ve 1000 bölüm boyunca yılanına yön ver. Yeni görünümler aç, yemleri topla ve kendi rekorunu geç.",
-    status: "İncelemede",
+    status: "App Store’da", appStoreUrl: "https://apps.apple.com/tr/app/retro-snake/id6811011415",
   },
   {
     slug: "bold-block-arcade",

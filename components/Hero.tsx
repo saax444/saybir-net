@@ -1,4 +1,5 @@
 "use client";
+import { cardIcon } from "@/lib/cardIcon";
 
 import { useEffect, useRef, useState } from "react";
 import { apps } from "@/data/apps";
@@ -62,7 +63,7 @@ export default function Hero() {
             <div className="showcase-app-grid" key={activePage}>
               {visibleApps.map((app) => (
                 <a className="showcase-app" href={`/apps/${app.slug}`} key={app.slug}>
-                  <img src={app.image} alt={`${app.name} uygulama ikonu`} />
+                  <img src={cardIcon(app.image)} alt={`${app.name} uygulama ikonu`} />
                   <strong>{app.name}</strong>
                 </a>
               ))}
