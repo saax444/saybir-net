@@ -222,5 +222,61 @@
         "body": "Garajda bisiklet profilini aç. Bakım planında zincir yağlama, lastik basıncı ve fren kontrolü için gösterilen durumları karşılaştır. Premium ile sınırsız bisiklet profili oluşturabilirsin."
       }
     ]
+  },
+  "yemekolay": {
+    "title": "Yemekolay ile Evdeki Malzemelere Göre Tarif Bul",
+    "h1": "Bugün ne pişirsem?",
+    "description": "Yemekolay’da elindeki malzemeleri seç, 6.000 tarif arasından eşleşenleri ve eksiklerini gör. Süreleri karşılaştır, Premium ile haftalık yemek planını oluştur.",
+    "heading": "Evdeki malzemelere göre nasıl tarif bulunur?",
+    "steps": [
+      {
+        "label": "Elindeki malzemeleri seç",
+        "body": "Örneğin evde hindi göğsü ve bezelye varsa Malzemeler bölümünde ikisini de ara ve seç. Sık kullandığın ürünleri kilerine ekleyerek sonraki aramalarda tekrar kullanabilirsin."
+      },
+      {
+        "label": "Eksikleri karşılaştır",
+        "body": "Sonuçlarda tariflerin eşleşme oranlarına bak. Örneğin bezelye ve taze fasulyeli hindi yemeği için taze fasulyenin eksik olup olmadığını tarifi açmadan kontrol edebilirsin."
+      },
+      {
+        "label": "Süreyi ve porsiyonu kontrol et",
+        "body": "Örnek tarif dört kişilik. Hazırlık için 18 dakika, pişirme için 40 dakika ayrılmış. Yemek saatine göre bu süreleri karşılaştır ve malzeme ölçülerine göz at."
+      },
+      {
+        "label": "Ücretsiz sürümde kaç tarif açabilirim?",
+        "body": "Malzeme araması ve tarif eşleştirmesi sınırsızdır. Her gün bir ayrıntılı tarif açabilir, istersen ödüllü reklam izleyerek ek tarife erişebilirsin."
+      },
+      {
+        "label": "Haftalık yemek planı nasıl hazırlanır?",
+        "body": "Premium ile tarifleri haftanın günlerine yerleştir. Yemekolay eksik malzemeleri tek alışveriş listesinde toplar. Kişi sayısını değiştirdiğinde porsiyon hesaplayıcı ölçüleri yeniden hesaplar."
+      }
+    ]
+  },
+  "bold-block-arcade": {
+    "title": "Bold Block Arcade – İnternetsiz Blok Bulmaca",
+    "h1": "Blokları yerleştir, satırları tamamla",
+    "description": "Bold Block Arcade’de renkli parçaları yerleştir, satırları temizle ve yüksek skorunu geliştir. Bölümlerde yıldız topla veya sonsuz modda oyna.",
+    "heading": "Bold Block Arcade nasıl oynanır?",
+    "steps": [
+      {
+        "label": "Parçanın sığacağı alanı bul",
+        "body": "Tahtanın altındaki parçalara bak. Bir parçayı seç ve şekline uygun boş karelerin üzerine sürükle. Yerleştirmeden önce diğer parçalara ne kadar alan kalacağını düşün."
+      },
+      {
+        "label": "Satırı tamamla",
+        "body": "Örneğin bir satırda yan yana üç boş kare kaldıysa yatay üçlü bir parçayla bu boşluğu doldurabilirsin. Tamamlanan satır temizlenince yeni hamleler için yer açılır."
+      },
+      {
+        "label": "Sonsuz modda skorunu geliştir",
+        "body": "Sonsuz modda kendi rekorunu geçmeye çalış. Büyük parçalar için bitişik boş kareler bırak. Tek karelik boşluklar arttıkça yeni parçaları yerleştirmek zorlaşır."
+      },
+      {
+        "label": "Yıldızlar ve dünya ödülleri nasıl çalışır?",
+        "body": "Her bölümün sonunda bir ila üç yıldız kazanabilirsin. Yıldızların kaydedilir. Her 50 bölümlük dünyanın kendi yıldız hedefleri ve ödülleri vardır."
+      },
+      {
+        "label": "İnternetsiz oynanabilir mi?",
+        "body": "Evet. Bold Block Arcade’i internet bağlantısı olmadan da oynayabilirsin."
+      }
+    ]
   }
 }

@@ -24,9 +24,9 @@ export const apps: AppInfo[] = [
     accent: "104 77 255",
     category: "Oyun",
     description:
-      "Renkli blokları eşleştirerek bölümleri tamamlayın, skorunuzu geliştirin ve güçlendiricileri kullanın.",
+      "Blokları yerleştirin, satırları tamamlayın ve her dünyada yıldız toplayın.",
     status: "App Store’da",
-    version: "1.3",
+    version: "1.6",
     appStoreUrl:
       "https://apps.apple.com/tr/app/bold-block-arcade/id6797037609",
   },
@@ -136,7 +136,7 @@ export const apps: AppInfo[] = [
     accent: "255 117 55",
     category: "Yiyecek ve İçecek",
     description:
-      "Günlük yemek kararlarını kolaylaştıran pratik iOS uygulaması.",
+      "Elinizdeki malzemelere göre 6.000 tarif arasından ne pişireceğinizi seçin.",
     status: "App Store’da",
     version: "1.0.1",
     appStoreUrl:

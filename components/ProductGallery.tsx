@@ -29,6 +29,14 @@ const captions: Record<string, {tr: string[], en: string[]}> = {
     tr: ["Haritada sürüş kaydını başlatma", "İstanbul’da bisiklet rotası keşfi", "Garajda zincir, lastik ve fren bakım planı"],
     en: ["Starting a ride recording on the map", "Exploring cycling routes in Istanbul", "Chain, tyre and brake maintenance in the garage"],
   },
+  yemekolay: {
+    tr: ["Bezelye ve taze fasulyeli hindi tarifinde süreler, porsiyon ve ölçüler", "Malzemelerle yemek bulma ve mutfak planı seçenekleri"],
+    en: ["Time, servings and quantities for turkey with peas and green beans", "Recipe search by ingredient and meal planning options"],
+  },
+  "bold-block-arcade": {
+    tr: ["Sonsuz modda renkli bloklarla 250 puanlık oyun", "Bölüm yolculuğu ve açılan ilk bölüm", "Bölüm ve sonsuz mod seçenekleri"],
+    en: ["Colourful blocks and a score of 250 in endless mode", "Level map with the first level unlocked", "Level and endless mode options"],
+  },
   hilock: {
     tr: ["Altı haneli PIN ve biyometrik giriş", "Hatalı PIN denemesi sınırı ve bekleme süresi ayarları"],
     en: ["Six-digit PIN and biometric sign-in", "Failed PIN attempt limit and lockout duration settings"],
