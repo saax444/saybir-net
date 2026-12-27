@@ -14,7 +14,7 @@ export const apps: AppInfo[] = [
   {
     slug: "filiz", name: "Filiz", image: "/apps/filiz.png",
     accent: "153 225 145", category: "Yaşam Tarzı", version: "1.0",
-    description: "Fotoğraftan bitkinizi tanıyın, yapraklardaki belirtileri inceleyin ve sulama zamanını takip edin. Fotoğraflar iPhone’unuzda analiz edilir.",
+    description: "Görselli katalogdan çiçeklerinizi seçin, bakım önerilerine bakın ve sulama günlerini takip edin.",
     status: "Hazırlanıyor",
   },
   {

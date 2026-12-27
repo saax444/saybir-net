@@ -9,7 +9,7 @@ import styles from "../app-page.module.css";
 type SupportConfig = { intro: string; topics: string[] };
 
 const supportBySlug: Record<string, SupportConfig> = {
-  filiz: {intro:"Fotoğrafı gün ışığında çekin. Tür önerisi için bitkiyi, hastalık kontrolü için tek bir yaprağı kadraja alın.",topics:["Katalogda bilimsel adla arama yapabilirsiniz.","Bildirimler için iPhone ayarlarında Filiz’e izin verin.","Pro erişimini geri yüklemek için satın aldığınız Apple hesabını kullanın."]},
+  filiz: {intro:"Çiçek ekle düğmesine dokunun ve katalogdan çiçeklerinizi seçin. Çiçek adına dokunarak sulama günlerini düzenleyebilirsiniz.",topics:["Ücretsiz sürümde üç çiçek eklenebilir. Pro üyeliği sona erince kayıtlar korunur. Üç veya daha fazla kayıt varsa yeni çiçek eklemek için önce sayıyı azaltın veya üyeliğinizi yenileyin.","Günlük hatırlatmayı zil simgesinden açın ve iPhone ayarlarında Filiz bildirimlerine izin verin.","Filiz Pro ekranından satın alımları geri yükleyebilirsiniz. Aboneliğinizi Apple hesabınızdan yönetebilirsiniz."]},
   "notun-var": {
     intro: "Kişiler bölümünde arkadaşınızın ID’sini girerek davet gönderin. Tek bir görevi paylaşmak için notun içinden davet edin. Destek talebinize kurtarma kodunuzu veya özel notlarınızı eklemeyin.",
     topics: ["Notun yanındaki bayrak ile şikâyet nedenini seçin. Kişiler bölümünde daveti veya üyeyi engelleyebilir, Engellenenler listesinden engeli kaldırabilirsiniz.", "Davet ulaşmadığında alıcının ID’sini ve bekleyen davetlerini kontrol edin.", "Alarm için iOS bildirim izinlerini ve Odak ayarlarını kontrol edin.", "Tekrarlanan görevlerde tik yalnızca ilgili gün için geçerlidir.", "Hesabı silmek için Kişiler bölümünden Hesap ve Pro’yu açın. Aboneliğinizi ayrıca Apple hesabınızdan yönetin."],

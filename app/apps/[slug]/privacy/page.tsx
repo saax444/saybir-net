@@ -14,8 +14,8 @@ type PrivacyConfig = {
 };
 
 const privacyBySlug: Record<string, PrivacyConfig> = {
-  filiz: {name:"Filiz", summary:"bitki tanıma ve bakım takibi için fotoğraf ve gözlemlerinizi cihazda işler.", sections:[
-    {title:"Fotoğraf ve bildirimler",paragraphs:["Filiz, analiz için fotoğrafları sunucuya göndermez. Bitki kayıtları ve fotoğrafları uygulamada saklanır. iOS yedekleme ayarlarınız ayrıca geçerlidir. Hatırlatmalar cihazda planlanır."]},
+  filiz: {name:"Filiz", summary:"çiçek kayıtlarını ve bakım bilgilerini iPhone’unuzda saklar.", sections:[
+    {title:"Çiçekleriniz ve bildirimler",paragraphs:["Filiz kamera veya fotoğraf arşivi erişimi istemez. Çiçek adları, belirti seçimleri ve sulama tarihleri cihazda saklanır. Kaydı silmek için çiçeğin ayrıntılarını açın ve Çiçeği sil’i seçin. iOS yedekleme ayarlarınız ayrıca geçerlidir. Hatırlatmalar izin verirseniz cihazda planlanır."]},
     {title:"Reklam ve abonelik",paragraphs:["Ücretsiz sürümde Google AdMob reklam sunumu, ölçüm ve sahtekârlığı önleme için IP adresi, cihaz tanımlayıcıları, etkileşim ve tanılama verilerini işleyebilir. Uygulanabildiğinde reklam gizlilik tercihlerinizi Pro ekranından değiştirebilirsiniz. Apple, ödemeyi yönetir. Filiz abonelik durumunu StoreKit ile doğrular ve Pro üyelerine reklam göstermez."]}
   ]},
   "notun-var": {

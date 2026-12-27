@@ -82,10 +82,10 @@ export default async function AppPage({ params }: { params: Promise<{ slug: stri
           <div className={styles.actions}>{app.appStoreUrl && <a href={app.appStoreUrl} target="_blank" rel="noopener noreferrer">App Store’da görüntüle ↗</a>}<Link className={styles.secondary} href={`/apps/${app.slug}/support`}>Destek</Link><Link className={styles.secondary} href={`/apps/${app.slug}/privacy`}>Gizlilik</Link>{["hushloom", "retro-snake"].includes(app.slug) && <Link className={styles.secondary} href={`/apps/${app.slug}/terms`}>Kullanım Koşulları</Link>}{app.slug === "retro-snake" && <><Link className={styles.secondary} href="/apps/retro-snake/eula">EULA</Link><Link className={styles.secondary} href="/apps/retro-snake/purchases">Satın Alma ve İade</Link></>}</div>
         </div>
       </section>
-      <section className={styles.content}>{app.slug === "filiz" ? <><h2>Yaprağın fotoğrafından bakım takvimine</h2>
-      <p>Ev bitkileri ve doğa için ayrı modellerle tür önerilerini karşılaştırın. Binden fazla kayıt arasından seçim yapın ve toprak nemine göre bir sonraki kontrolü planlayın.</p>
-      <p>Yaprak analizi domates, elma, üzüm ve diğer desteklenen tarım bitkilerindeki olası hastalıkları gösterir. Sonuçlar tahmin niteliğindedir.</p>
-      <p>Fotoğraf analizi ve bakım takibi çevrimdışı çalışır. Ücretsiz sürüm reklam içerir. Filiz Pro aylık abonelikle reklamları kaldırır.</p>
+      <section className={styles.content}>{app.slug === "filiz" ? <><h2>Çiçeklerinizin bakımını takip edin</h2>
+      <p>Türkçe veya bilimsel adla arama yapın. Görselli katalogdan birden fazla çiçek seçin ve her biri için sulama aralığını belirleyin.</p>
+      <p>Toprağı kontrol edin, sulamayı kaydedin veya bir gün erteleyin. Bakım önerileri ve günlük hatırlatmalar çevrimdışı çalışır.</p>
+      <p>Ücretsiz sürüm reklam içerir ve üç çiçeğe kadar takip sunar. Filiz Pro aylık abonelikle sınırsız çiçek ve reklamsız kullanım sağlar. Yerel fiyat satın almadan önce App Store’da gösterilir.</p>
       <p>iPhone için hazırlanıyor.</p></> : app.slug === "notun-var" ? <><h2>Birlikte hatırlayın</h2>
       <p>Alışveriş listenize tek seferlik bir not ekleyin veya her akşam 19.00 için çöp hatırlatması kurun. Bugünkü işi işaretlediğinizde yarının hatırlatması korunur.</p>
       <p>Sayfanıza ID ile davet gönderin. Ücretsiz sayfalar sahibiyle birlikte 3, Pro sayfalar 20 kişiliktir. Ana ekran widget’ından veya Apple Watch’tan görevleri işaretleyebilirsiniz.</p>
