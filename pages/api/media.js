@@ -1,4 +1,4 @@
-import {attachment,scoped,write,rate} from '../../nv/db.js'
+import {attachment,scoped,write,rate,sqlEnabled} from '../../nv/db.js'
 import {digest} from '../../nv/identity.js'
 export default async function media(req,res){
  res.setHeader('X-Content-Type-Options','nosniff')
@@ -8,6 +8,8 @@ export default async function media(req,res){
  if(typeof page!=='string'||!page||typeof key!=='string'||!key||page.length>256||key.length>256)return res.status(400).end()
  if(remove!==undefined&&typeof remove!=='boolean')return res.status(400).end()
  if(!['photo','audio'].includes(kind))return res.status(400).end()
+ // Media is SQL-only. Never fall back to the legacy Blob snapshot.
+ if(!sqlEnabled)return res.status(503).end()
  let stage="lookup"
  try{
  const {data,version}=await scoped(digest(req.headers.authorization.slice(7)),page)
