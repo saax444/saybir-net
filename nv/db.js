@@ -1,6 +1,14 @@
 import {get,put} from '@vercel/blob'
 import pg from 'pg'
-const url=process.env.NOTES_DATABASE_URL
+function databaseUrl(value){
+ if(!value)return value
+ const parsed=new URL(value)
+ if(['require','prefer','verify-ca'].includes(parsed.searchParams.get('sslmode'))){
+ parsed.searchParams.set('sslmode','verify-full')
+ }
+ return parsed.href
+}
+const url=databaseUrl(process.env.NOTES_DATABASE_URL)
 const pool=url?new pg.Pool({connectionString:url,max:3,idleTimeoutMillis:4000,connectionTimeoutMillis:8000,allowExitOnIdle:true}):null
 export const sqlEnabled=!!pool
 export async function blobState(){

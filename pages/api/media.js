@@ -5,15 +5,20 @@ export default async function media(req,res){
  res.setHeader('Cache-Control','private, no-store')
  if(req.method!=='POST'||!req.headers.authorization?.startsWith('Bearer '))return res.status(403).end()
  const {page,key,kind,content,remove}=req.body||{}
+ if(typeof page!=='string'||!page||typeof key!=='string'||!key||page.length>256||key.length>256)return res.status(400).end()
+ if(remove!==undefined&&typeof remove!=='boolean')return res.status(400).end()
  if(!['photo','audio'].includes(kind))return res.status(400).end()
+ let stage="lookup"
+ try{
  const {data,version}=await scoped(digest(req.headers.authorization.slice(7)),page)
  const me=data.users.find(u=>u.hash===digest(req.headers.authorization.slice(7)))
  const p=data.pages.find(p=>p.id===page)
- const n=p?.notes.find(n=>n.id===key&&!n.deleted)
- if(!me||!n||!p.members.includes(me.id)||p.scope?.[me.id]&&p.scope[me.id]!==key||!await rate(digest(me.id)))return res.status(403).end()
+ const n=p?.notes?.find(n=>n.id===key&&!n.deleted)
+ if(!me||!n||!p.members?.includes(me.id)||p.scope?.[me.id]&&p.scope[me.id]!==key||!await rate(digest(me.id)))return res.status(403).end()
  const old=n[kind]
  if(!content&&!remove){
  if(!old)return res.status(404).end()
+ stage="download"
  const file=await attachment(old)
  if(!file)return res.status(404).end()
  res.setHeader('Content-Type',kind==='photo'?'image/jpeg':'audio/mp4');return res.status(200).send(file)
@@ -29,7 +34,14 @@ export default async function media(req,res){
  data.upload={path:n[kind],bytes}
  }
  if(old)data.cleanup=[old]
- try{await write(data,version)}catch(e){return res.status(e.message==='Storage limit'?507:409).end()}
+ stage="write"
+ await write(data,version)
  return res.json({ok:true})
+ }catch(e){
+ if(e.message==='Precondition')return res.status(409).end()
+ if(e.message==='Storage limit')return res.status(507).end()
+ console.error('Media operation failed',stage,/^[A-Z0-9_]{3,24}$/.test(e.code)?e.code:'unknown')
+ return res.status(503).end()
+ }
 }
 export const config={api:{bodyParser:{sizeLimit:"3mb"}}}
