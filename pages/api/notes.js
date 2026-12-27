@@ -227,6 +227,7 @@ function run(state,token,{sandboxClient,accessoryHash,accessory,expected,product
 }
 const limits=new Map()
 export default async function handler(req,res){
+ res.setHeader('X-Content-Type-Options','nosniff')
  res.setHeader('Cache-Control','private, no-store')
  if(req.method!=='POST')return res.status(405).json({error:'POST'})
  const ip=req.headers['x-real-ip']||'unknown'
@@ -238,7 +239,8 @@ export default async function handler(req,res){
  if(count>150)return res.status(429).json({error:'Biraz bekleyin'})
  try{
  if(!req.headers.authorization?.startsWith('Bearer ')||Number(req.headers['content-length'])>24576)return res.status(400).json({error:'Geçersiz istek'})
- const body=typeof req.body==='string'?JSON.parse(req.body):req.body
+ let body
+ try{body=typeof req.body==='string'?JSON.parse(req.body):req.body}catch{return res.status(400).json({error:'Geçersiz istek'})}
  if(!body||JSON.stringify(body).length>24576)return res.status(400).json({error:'İstek çok uzun'})
  if(!await rate(digest(ip)))return res.status(429).json({error:'Biraz bekleyin'})
  let verified
@@ -249,7 +251,7 @@ export default async function handler(req,res){
  let snapshot=narrow?await scoped(hash,null,body.accessory===true):await read()
  if(narrow&&body.device&&snapshot.data.users.find(u=>u.hash===hash)?.device!==body.device)snapshot=await read()
  const {data,version}=snapshot
- res.setHeader?.("X-Notes-Store",String(version).startsWith("blob:")?"blob":"postgres")
+
  const attachments=()=>data.pages.flatMap(p=>p.notes.flatMap(n=>[n.audio,n.photo]).filter(Boolean))
  const files=attachments()
  let update
@@ -271,5 +273,5 @@ export default async function handler(req,res){
  if(body.op==='register')update.result.signingReady=ready()
  return res.json(update.result)
  }
- }catch(e){console.error(e.name,e.message.replace(/https?:[^ ]+/g,'url').slice(0,160));return res.status(503).json({error:'Servis geçici olarak kullanılamıyor'})}
+ }catch(e){console.error('Notes request failed');return res.status(503).json({error:'Servis geçici olarak kullanılamıyor'})}
 }

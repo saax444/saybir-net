@@ -1,6 +1,7 @@
 import {attachment,scoped,write,rate} from '../../nv/db.js'
 import {digest} from '../../nv/identity.js'
 export default async function media(req,res){
+ res.setHeader('X-Content-Type-Options','nosniff')
  res.setHeader('Cache-Control','private, no-store')
  if(req.method!=='POST'||!req.headers.authorization?.startsWith('Bearer '))return res.status(403).end()
  const {page,key,kind,content,remove}=req.body||{}
