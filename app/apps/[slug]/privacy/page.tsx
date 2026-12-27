@@ -19,6 +19,10 @@ const privacyBySlug: Record<string, PrivacyConfig> = {
   "summary": "seçtiğiniz kişilerle not ve hatırlatma paylaşmanızı sağlar.",
   "sections": [
     {
+      "title": "Şikâyet ve engelleme",
+      "paragraphs": ["Şikâyet ettiğiniz notun metni, ek referansları, ilgili kullanıcı ve sayfa kimlikleri ile bildirim nedeni kötüye kullanımı incelemek için saklanır. Engellediğiniz kişilerin kimlikleri yeniden daveti önlemek için hesabınızla ilişkilendirilir. Engeli Kişiler bölümünden kaldırabilirsiniz. İnceleme ve silme talepleri için hello@saybir.net adresine yazabilirsiniz."]
+    },
+    {
       "title": "Hangi bilgiler kullanılır?",
       "paragraphs": [
         "Adınız, rastgele kimliğiniz, üyelikleriniz, davetleriniz, notlarınız, ekleriniz, görev geçmişiniz ve alarm zamanları eşitleme için saklanır. Oturum anahtarı cihazın güvenli anahtar zincirinde tutulur. Apple ile giriş yaparsanız Apple kullanıcı kimliğinin özeti hesabınızla ilişkilendirilir. Pro doğrulaması için işlem bilgileri kullanılır."

@@ -11,7 +11,7 @@ type SupportConfig = { intro: string; topics: string[] };
 const supportBySlug: Record<string, SupportConfig> = {
   "notun-var": {
     intro: "Kişiler bölümünde arkadaşınızın ID’sini girerek davet gönderin. Tek bir görevi paylaşmak için notun içinden davet edin. Destek talebinize kurtarma kodunuzu veya özel notlarınızı eklemeyin.",
-    topics: ["Davet ulaşmadığında alıcının ID’sini ve bekleyen davetlerini kontrol edin.", "Alarm için iOS bildirim izinlerini ve Odak ayarlarını kontrol edin.", "Tekrarlanan görevlerde tik yalnızca ilgili gün için geçerlidir.", "Hesabı silmek için Kişiler bölümünden Hesap ve Pro’yu açın. Aboneliğinizi ayrıca Apple hesabınızdan yönetin."],
+    topics: ["Notun yanındaki bayrak ile şikâyet nedenini seçin. Kişiler bölümünde daveti veya üyeyi engelleyebilir, Engellenenler listesinden engeli kaldırabilirsiniz.", "Davet ulaşmadığında alıcının ID’sini ve bekleyen davetlerini kontrol edin.", "Alarm için iOS bildirim izinlerini ve Odak ayarlarını kontrol edin.", "Tekrarlanan görevlerde tik yalnızca ilgili gün için geçerlidir.", "Hesabı silmek için Kişiler bölümünden Hesap ve Pro’yu açın. Aboneliğinizi ayrıca Apple hesabınızdan yönetin."],
   },
   "hushloom": {
     intro: "Hushloom için ses oynatma, reklam izni, Premium abonelik, satın alımları geri yükleme ve gizlilik desteği bu sayfa üzerinden sağlanır.",
