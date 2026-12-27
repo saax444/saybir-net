@@ -12,6 +12,12 @@ export type AppInfo = {
 
 export const apps: AppInfo[] = [
   {
+    slug: "filiz", name: "Filiz", image: "/apps/filiz.png",
+    accent: "153 225 145", category: "Yaşam Tarzı", version: "1.0",
+    description: "Fotoğraftan bitkinizi tanıyın, yapraklardaki belirtileri inceleyin ve sulama zamanını takip edin. Fotoğraflar iPhone’unuzda analiz edilir.",
+    status: "Hazırlanıyor",
+  },
+  {
     slug: "notun-var", name: "Notun Var", image: "/apps/notun-var.png",
     accent: "145 209 82", category: "Üretkenlik", version: "1.0",
     description: "Günlük işleri ve tekrarlayan hatırlatmaları ortak bir sayfada paylaşın. Biriniz görevi tamamladığında herkes görsün.",

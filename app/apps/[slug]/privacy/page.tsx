@@ -14,6 +14,10 @@ type PrivacyConfig = {
 };
 
 const privacyBySlug: Record<string, PrivacyConfig> = {
+  filiz: {name:"Filiz", summary:"bitki tanıma ve bakım takibi için fotoğraf ve gözlemlerinizi cihazda işler.", sections:[
+    {title:"Fotoğraf ve bildirimler",paragraphs:["Filiz, analiz için fotoğrafları sunucuya göndermez. Bitki kayıtları ve fotoğrafları uygulamada saklanır. iOS yedekleme ayarlarınız ayrıca geçerlidir. Hatırlatmalar cihazda planlanır."]},
+    {title:"Reklam ve abonelik",paragraphs:["Ücretsiz sürümde Google AdMob reklam sunumu, ölçüm ve sahtekârlığı önleme için IP adresi, cihaz tanımlayıcıları, etkileşim ve tanılama verilerini işleyebilir. Uygulanabildiğinde reklam gizlilik tercihlerinizi Pro ekranından değiştirebilirsiniz. Apple, ödemeyi yönetir. Filiz abonelik durumunu StoreKit ile doğrular ve Pro üyelerine reklam göstermez."]}
+  ]},
   "notun-var": {
   "name": "Notun Var",
   "summary": "seçtiğiniz kişilerle not ve hatırlatma paylaşmanızı sağlar.",
@@ -632,7 +636,7 @@ export default async function PrivacyPage({
         <section className={styles.content}>
           <span className={styles.kicker}>Gizlilik</span>
           <h1>{app.name} Gizlilik Politikası</h1>
-          <p><strong>Son güncelleme:</strong> 16 Ağustos 2026</p>
+          <p><strong>Son güncelleme:</strong> {app.slug === "filiz" ? "27 Aralık 2026" : "16 Ağustos 2026"}</p>
 
           <h3>1. Genel Bakış</h3>
           <p>

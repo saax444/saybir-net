@@ -78,11 +78,15 @@ export default async function AppPage({ params }: { params: Promise<{ slug: stri
       <section className={styles.hero}>
         <img className={styles.icon} src={app.image} alt={`${app.name} ikonu`} />
         <div><span className={styles.kicker}>{app.category}</span><h1>{app.name}</h1><p>{app.description}</p>
-          <div className={styles.meta}>{app.version && <span>Sürüm {app.version}</span>}<span>{app.slug === "notun-var" ? "iPhone ve Apple Watch" : ["hushloom", "retro-snake"].includes(app.slug) ? "iPhone" : "iPhone ve iPad"}</span></div>
+          <div className={styles.meta}>{app.version && <span>Sürüm {app.version}</span>}<span>{app.slug === "notun-var" ? "iPhone ve Apple Watch" : ["filiz", "hushloom", "retro-snake"].includes(app.slug) ? "iPhone" : "iPhone ve iPad"}</span></div>
           <div className={styles.actions}>{app.appStoreUrl && <a href={app.appStoreUrl} target="_blank" rel="noopener noreferrer">App Store’da görüntüle ↗</a>}<Link className={styles.secondary} href={`/apps/${app.slug}/support`}>Destek</Link><Link className={styles.secondary} href={`/apps/${app.slug}/privacy`}>Gizlilik</Link>{["hushloom", "retro-snake"].includes(app.slug) && <Link className={styles.secondary} href={`/apps/${app.slug}/terms`}>Kullanım Koşulları</Link>}{app.slug === "retro-snake" && <><Link className={styles.secondary} href="/apps/retro-snake/eula">EULA</Link><Link className={styles.secondary} href="/apps/retro-snake/purchases">Satın Alma ve İade</Link></>}</div>
         </div>
       </section>
-      <section className={styles.content}>{app.slug === "notun-var" ? <><h2>Birlikte hatırlayın</h2>
+      <section className={styles.content}>{app.slug === "filiz" ? <><h2>Yaprağın fotoğrafından bakım takvimine</h2>
+      <p>Ev bitkileri ve doğa için ayrı modellerle tür önerilerini karşılaştırın. Binden fazla kayıt arasından seçim yapın ve toprak nemine göre bir sonraki kontrolü planlayın.</p>
+      <p>Yaprak analizi domates, elma, üzüm ve diğer desteklenen tarım bitkilerindeki olası hastalıkları gösterir. Sonuçlar tahmin niteliğindedir.</p>
+      <p>Fotoğraf analizi ve bakım takibi çevrimdışı çalışır. Ücretsiz sürüm reklam içerir. Filiz Pro aylık abonelikle reklamları kaldırır.</p>
+      <p>iPhone için hazırlanıyor.</p></> : app.slug === "notun-var" ? <><h2>Birlikte hatırlayın</h2>
       <p>Alışveriş listenize tek seferlik bir not ekleyin veya her akşam 19.00 için çöp hatırlatması kurun. Bugünkü işi işaretlediğinizde yarının hatırlatması korunur.</p>
       <p>Sayfanıza ID ile davet gönderin. Ücretsiz sayfalar sahibiyle birlikte 3, Pro sayfalar 20 kişiliktir. Ana ekran widget’ından veya Apple Watch’tan görevleri işaretleyebilirsiniz.</p>
       <p>App Store yayını için hazırlanıyor.</p></> : <><h2>Resmî uygulama sayfası</h2><p>Bu sayfa {app.name} için ürün bilgileri, App Store bağlantısı, destek ve gizlilik belgelerinin güncel merkezidir.</p></>}</section>
