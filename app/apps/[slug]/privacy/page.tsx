@@ -16,7 +16,8 @@ type PrivacyConfig = {
 const privacyBySlug: Record<string, PrivacyConfig> = {
   filiz: {name:"Filiz", summary:"çiçek kayıtlarını ve bakım bilgilerini iPhone’unuzda saklar.", sections:[
     {title:"Çiçekleriniz ve bildirimler",paragraphs:["Filiz kamera veya fotoğraf arşivi erişimi istemez. Çiçek adları, belirti seçimleri ve sulama tarihleri cihazda saklanır. Kaydı silmek için çiçeğin ayrıntılarını açın ve Çiçeği sil’i seçin. iOS yedekleme ayarlarınız ayrıca geçerlidir. Hatırlatmalar izin verirseniz cihazda planlanır."]},
-    {title:"Reklam ve abonelik",paragraphs:["Ücretsiz sürümde Google AdMob reklam sunumu, ölçüm ve sahtekârlığı önleme için IP adresi, cihaz tanımlayıcıları, etkileşim ve tanılama verilerini işleyebilir. Uygulanabildiğinde reklam gizlilik tercihlerinizi Pro ekranından değiştirebilirsiniz. Apple, ödemeyi yönetir. Filiz abonelik durumunu StoreKit ile doğrular ve Pro üyelerine reklam göstermez."]}
+    {title:"Reklam ve izinler",paragraphs:["Ücretsiz sürümde Google AdMob ve Google’ın izin yönetimi hizmeti IP adresinden tahmin edilen yaklaşık konum, cihaz tanımlayıcıları, reklam ve uygulama etkileşimleri, performans, çökme ve diğer tanılama verilerini işleyebilir. Bu bilgiler reklam sunumu ve ölçümü, analiz, pazarlama, izin yönetimi ve sahtekârlığı önleme için kullanılabilir.","İzin verirseniz reklam kimliği farklı uygulama ve sitelerdeki etkinlikle ilişkilendirilebilir. iOS izleme izni verilmediğinde Filiz kişiselleştirilmemiş reklam ister. İzleme iznini iPhone’un Gizlilik ve Güvenlik ayarlarından, varsa reklam gizlilik tercihlerinizi Filiz Pro ekranından değiştirebilirsiniz."]},
+    {title:"Abonelik",paragraphs:["Apple ödemeyi yönetir. Filiz, üyelik durumunu cihazda StoreKit ile doğrular ve Pro üyelerine reklam göstermez. Aboneliğinizi Apple hesabınızdan iptal edebilirsiniz. Üyelik bittiğinde kayıtlarınız korunur."]}
   ]},
   "notun-var": {
   "name": "Notun Var",
