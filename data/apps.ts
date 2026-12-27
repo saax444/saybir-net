@@ -5,12 +5,18 @@ export type AppInfo = {
   accent: string;
   category: string;
   description: string;
-  status: "App Store’da" | "İncelemede";
+  status: "App Store’da" | "İncelemede" | "Hazırlanıyor";
   appStoreUrl?: string;
   version?: string;
 };
 
 export const apps: AppInfo[] = [
+  {
+    slug: "notun-var", name: "Notun Var", image: "/apps/notun-var.png",
+    accent: "145 209 82", category: "Üretkenlik", version: "1.0",
+    description: "Günlük işleri ve tekrarlayan hatırlatmaları ortak bir sayfada paylaşın. Biriniz görevi tamamladığında herkes görsün.",
+    status: "Hazırlanıyor",
+  },
   {
     slug: "retro-snake", name: "Retro Snake", image: "/apps/retro-snake.png",
     accent: "102 213 154", category: "Oyun", version: "1.0",

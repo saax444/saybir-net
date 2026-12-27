@@ -14,6 +14,36 @@ type PrivacyConfig = {
 };
 
 const privacyBySlug: Record<string, PrivacyConfig> = {
+  "notun-var": {
+  "name": "Notun Var",
+  "summary": "seçtiğiniz kişilerle not ve hatırlatma paylaşmanızı sağlar.",
+  "sections": [
+    {
+      "title": "Hangi bilgiler kullanılır?",
+      "paragraphs": [
+        "Adınız, rastgele kimliğiniz, üyelikleriniz, davetleriniz, notlarınız, ekleriniz, görev geçmişiniz ve alarm zamanları eşitleme için saklanır. Oturum anahtarı cihazın güvenli anahtar zincirinde tutulur. Apple ile giriş yaparsanız Apple kullanıcı kimliğinin özeti hesabınızla ilişkilendirilir. Pro doğrulaması için işlem bilgileri kullanılır."
+      ]
+    },
+    {
+      "title": "Paylaşım",
+      "paragraphs": [
+        "Sayfa üyeleri ortak içeriği, tek nota davet edilen kişiler yalnızca ilgili notu görebilir. Bildirimlere izin verirseniz cihaz bildirim kimliği ve alarm metni Apple bildirim servisi üzerinden işlenir. Kilit ekranında bildirim içeriği görünebilir. Sunucu Vercel üzerinde çalışır. Hesaplar ve ortak sayfalar Frankfurt’taki Neon PostgreSQL veritabanında saklanır. Dosya ekleri ve geçiş yedekleri özel Vercel Blob deposunda tutulur. Fotoğraf ve ses yalnızca eklemeyi seçerseniz sunucuya yüklenir. Konum hatırlatmaları cihazda işlenir."
+      ]
+    },
+    {
+      "title": "Reklamlar",
+      "paragraphs": [
+        "Ücretsiz sürümde Google AdMob reklam gösterebilir. Google cihaz ve bağlantı bilgilerini, reklam etkileşimlerini ve tanılama verilerini işleyebilir. İzin verirseniz Google, reklamların gösterimi ve ölçümü için cihaz kimliğinizi diğer uygulama ve sitelerdeki etkinlikle ilişkilendirebilir. Takip iznini iOS ayarlarından değiştirebilirsiniz. IP adresinden veya konum izninden yaklaşık konum çıkarılabilir. Uygun bölgelerde reklam tercihlerinizi Hesap ve Pro bölümünden değiştirebilirsiniz. https://policies.google.com/privacy"
+      ]
+    },
+    {
+      "title": "Silme ve kontrol",
+      "paragraphs": [
+        "Silinen notlar 30 gün boyunca geri yüklenebilir. Kişiler bölümünde Hesap ve Pro üzerinden hesabınızı ve sahip olduğunuz sayfayı silebilirsiniz. Diğer üyelerin sayfalarındaki ortak içerikler kalabilir. Önceden paylaşılmış kopyalar ve teslim edilmiş bildirimler geri alınamaz. Apple abonelikleri ayrıca yönetilir."
+      ]
+    }
+  ]
+},
   "hushloom": {
     name: "Hushloom",
     summary: "uyku, odaklanma ve rahatlama için ses katmanları ve zamanlanmış oturumlar sunan bir iPhone uygulamasıdır.",
@@ -572,6 +602,8 @@ export async function generateMetadata({
     image: app.image,
   });
 }
+
+export function generateStaticParams() { return [{ slug: "notun-var" }]; }
 
 export default async function PrivacyPage({
   params,
