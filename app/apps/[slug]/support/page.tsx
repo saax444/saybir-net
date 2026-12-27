@@ -129,7 +129,7 @@ const supportBySlug: Record<string, SupportConfig> = {
         ],
   },
   "tartarot": {
-    intro: "TarTarot için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
+    intro: "Öyküyü arşivlemek için açılışı, her iki yolu ve iki sonu doldurun. Taslağınız cihazınızda saklanır. TarTarot için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
     topics: [
       "Günlük tarot",
       "Üç kart açılımı",

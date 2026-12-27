@@ -403,7 +403,7 @@ const privacyBySlug: Record<string, PrivacyConfig> = {
   },
   "tartarot": {
     name: "TarTarot",
-    summary: "günlük tarot, üç kart ve Evet/Hayır gibi eğlence amaçlı tarot deneyimleri sunan bir iOS uygulamasıdır.",
+    summary: "öykü taslaklarını ve arşivlenen metinleri cihazda saklar. Paylaşmayı seçtiğiniz metin seçtiğiniz uygulamaya aktarılır. TarTarot günlük tarot, üç kart ve Evet/Hayır gibi eğlence amaçlı tarot deneyimleri sunan bir iOS uygulamasıdır.",
     sections: [
       {
         title: "Kart Seçimleri ve Günlük",

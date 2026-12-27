@@ -11,7 +11,7 @@ import BrandLogo from "@/components/BrandLogo";
 import { apps, getApp } from "@/data/apps";
 import styles from "./app-page.module.css";
 
-export function generateStaticParams() { return apps.map((app) => ({ slug: app.slug })); }
+export function generateStaticParams() { return apps.filter(a => a.slug !== "hushloom").map((app) => ({ slug: app.slug })); }
 
 const seoTitles: Record<string, string> = {
   "ezan-vakti": "Ezan Vakti - Namaz Vakitleri ve Kıble",
@@ -27,7 +27,7 @@ const seoTitles: Record<string, string> = {
   "vibelens": "VibeLens - Sohbet ve İletişim Analizi",
   "melodymap": "Melody Map - Müzik Keşfi ve Önerileri",
   "history": "HiStory - Günlük Tarih Bilgileri",
-  "tartarot": "TarTarot - Tarot Kartları ve Yorumları",
+  "tartarot": "TarTarot - Öykü Atölyesi ve Günlük",
   "retro-snake": "Retro Snake - Klasik Yılan Oyunu",
   "bold-block-arcade": "Bold Block Arcade - Blok Bulmaca Oyunu",
   "ref-ref-ref": "Ref!Ref!Ref! - Refleks ve Hız Oyunu",
@@ -78,18 +78,21 @@ export default async function AppPage({ params }: { params: Promise<{ slug: stri
       <section className={styles.hero}>
         <img className={styles.icon} src={app.image} alt={`${app.name} ikonu`} />
         <div><span className={styles.kicker}>{app.category}</span><h1>{app.name}</h1><p>{app.description}</p>
-          <div className={styles.meta}>{app.version && <span>Sürüm {app.version}</span>}<span>{app.slug === "notun-var" ? "iPhone ve Apple Watch" : ["filiz", "hushloom", "retro-snake"].includes(app.slug) ? "iPhone" : "iPhone ve iPad"}</span></div>
-          <div className={styles.actions}>{app.appStoreUrl && <a href={app.appStoreUrl} target="_blank" rel="noopener noreferrer">App Store’da görüntüle ↗</a>}<Link className={styles.secondary} href={`/apps/${app.slug}/support`}>Destek</Link><Link className={styles.secondary} href={`/apps/${app.slug}/privacy`}>Gizlilik</Link>{["hushloom", "retro-snake"].includes(app.slug) && <Link className={styles.secondary} href={`/apps/${app.slug}/terms`}>Kullanım Koşulları</Link>}{app.slug === "retro-snake" && <><Link className={styles.secondary} href="/apps/retro-snake/eula">EULA</Link><Link className={styles.secondary} href="/apps/retro-snake/purchases">Satın Alma ve İade</Link></>}</div>
+          <div className={styles.meta}><span>{app.status}</span>{app.version && <span>Sürüm {app.version}</span>}<span>{app.slug === "notun-var" ? "iPhone ve Apple Watch" : ["filiz", "hushloom", "retro-snake", "tartarot"].includes(app.slug) ? "iPhone" : "iPhone ve iPad"}</span></div>
+          <div className={styles.actions}>
+            {app.slug === "notun-var" && <a className={styles.secondary} href="https://notunvar.saybir.net/">Notun Var sitesi ↗</a>}
+            {app.slug === "history" && <a className={styles.secondary} href="https://saax444.github.io/history-site/">HiStory sitesi ↗</a>}
+            {app.appStoreUrl && <a href={app.appStoreUrl} target="_blank" rel="noopener noreferrer">App Store’da görüntüle ↗</a>}<Link className={styles.secondary} href={`/apps/${app.slug}/support`}>Destek</Link><Link className={styles.secondary} href={`/apps/${app.slug}/privacy`}>Gizlilik</Link>{["hushloom", "sancta", "retro-snake"].includes(app.slug) && <Link className={styles.secondary} href={`/apps/${app.slug}/terms`}>Kullanım Koşulları</Link>}{app.slug === "retro-snake" && <><Link className={styles.secondary} href="/apps/retro-snake/eula">EULA</Link><Link className={styles.secondary} href="/apps/retro-snake/purchases">Satın Alma ve İade</Link></>}</div>
         </div>
       </section>
       <section className={styles.content}>{app.slug === "filiz" ? <><h2>Çiçeklerinizin bakımını takip edin</h2>
       <p>Türkçe veya bilimsel adla arama yapın. Görselli katalogdan birden fazla çiçek seçin ve her biri için sulama aralığını belirleyin.</p>
       <p>Toprağı kontrol edin, sulamayı kaydedin veya bir gün erteleyin. Bakım önerileri ve günlük hatırlatmalar çevrimdışı çalışır.</p>
       <p>Ücretsiz sürüm reklam içerir ve üç çiçeğe kadar takip sunar. Filiz Pro aylık abonelikle sınırsız çiçek ve reklamsız kullanım sağlar. Yerel fiyat satın almadan önce App Store’da gösterilir.</p>
-      <p>iPhone için hazırlanıyor.</p></> : app.slug === "notun-var" ? <><h2>Birlikte hatırlayın</h2>
+      <p>iPhone sürümü Apple incelemesi için gönderildi.</p></> : app.slug === "notun-var" ? <><h2>Birlikte hatırlayın</h2>
       <p>Alışveriş listenize tek seferlik bir not ekleyin veya her akşam 19.00 için çöp hatırlatması kurun. Bugünkü işi işaretlediğinizde yarının hatırlatması korunur.</p>
       <p>Sayfanıza ID ile davet gönderin. Ücretsiz sayfalar sahibiyle birlikte 3, Pro sayfalar 20 kişiliktir. Ana ekran widget’ından veya Apple Watch’tan görevleri işaretleyebilirsiniz.</p>
-      <p>App Store yayını için hazırlanıyor.</p></> : <><h2>Resmî uygulama sayfası</h2><p>Bu sayfa {app.name} için ürün bilgileri, App Store bağlantısı, destek ve gizlilik belgelerinin güncel merkezidir.</p></>}</section>
+      <p>Apple incelemesi için gönderildi.</p></> : app.slug === "sancta" ? <><h2>İki metinde aynı izi sürün</h2><p>Bible bölümünden Parallel reading desk’i açın. Crossing water ile Çıkış 14 ve Matta 14’ü birlikte okuyun. İki sütunda da aynı sözcüğü arayabilir, ayetlere dokunarak kaynaklarıyla birlikte notunuza ekleyebilirsiniz.</p><p>Douay–Rheims 1899 metninin 73 kitabı çevrimdışı okunabilir. Kaydettiğiniz karşılaştırmaları yeniden açabilir ve paylaşabilirsiniz.</p></> : app.slug === "tartarot" ? <><h2>Bir nesne, iki ayrı son</h2><p>Defter içerisinde Öykü atölyesi’ni açın. Kahramanınızın sakladığı nesneyi yazın. İlk yolda onu bir yabancıya verin, ikincisinde saklayın. Her kararın sonuçlarını kendiniz yazıp iki metni birlikte arşivleyin.</p></> : app.slug === "saytuner" ? <><h2>İlk telinizi akort edin</h2><p>Çalgınızı ve düzeninizi seçin. Dinlemeyi başlatın, diğer telleri susturun ve tek tele vurun. İbreyi takip ederek küçük ayarlamalar yapın.</p></> : app.slug === "charai" ? <><h2>Karakterinizi oluşturun</h2><p>Karakterin özelliklerini ve konuşma tarzını belirleyin. Desteklenen cihazlarda Apple Intelligence kullanılabilir. Cihazdaki model hazır değilse yerel yanıt motoru devreye girer.</p></> : <><h2>Resmî uygulama sayfası</h2><p>Bu sayfa {app.name} için ürün bilgileri, App Store bağlantısı, destek ve gizlilik belgelerinin güncel merkezidir.</p></>}</section>
     </main>
   </div>;
 }

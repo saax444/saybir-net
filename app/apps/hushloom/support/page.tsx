@@ -19,7 +19,7 @@ export default function HushloomSupportPage() {
       <main className={styles.main}>
         <section className={styles.content}>
           <span className={styles.kicker}>Destek</span>
-          <h1>Hushloom Destek</h1>
+          <h1>Hushloom Destek</h1><p>Ses yolculuğunu başlatmak için Sound Lab içinde farklı iki ses seçin. Geçişi düzenlemek için çalmayı durdurun. Kaydetmeden önce yolculuğa bir ad verin.</p>
           <p>
             Hushloom ile ilgili teknik sorunlar, Premium, reklamlar, ses oynatma ve geri bildirimler
             için bu sayfayı kullanabilirsiniz.

@@ -11,21 +11,25 @@ export type AppInfo = {
 };
 
 export const apps: AppInfo[] = [
+  {"slug": "sancta", "name": "Sancta", "image": "/apps/sancta.png", "category": "Dua ve Tefekkür", "accent": "203 172 110", "description": "İki Kutsal Kitap bölümünü yan yana okuyun, ortak ifadeleri arayın ve seçtiğiniz ayetlerle kendi notlarınızı hazırlayın.", "status": "İncelemede", "version": "1.0"},
+  {"slug": "hushloom", "name": "Hushloom", "image": "/apps/hushloom.png", "category": "Ses ve Odaklanma", "accent": "141 176 242", "description": "İki ortam sesi seçin, aralarındaki geçişi beş noktada ayarlayın ve ses yolculuğunuzu kaydedin.", "status": "İncelemede", "version": "1.2"},
+  {"slug": "saytuner", "name": "SayTuner", "image": "/apps/saytuner.png", "category": "Müzik", "accent": "107 211 192", "description": "Çalgınızın akort düzenini seçin. Mikrofonla telin sesini ölçün ve hedef notaya ne kadar yaklaştığınızı görün.", "status": "Hazırlanıyor", "version": "1.0"},
+  {"slug": "charai", "name": "Charai", "image": "/apps/charai.png", "category": "Sohbet", "accent": "183 154 255", "description": "Kendi karakterlerinizi tasarlayın, yanıt tarzlarını seçin ve cihazınızda saklanan sohbetlere kaldığınız yerden devam edin.", "status": "Hazırlanıyor", "version": "1.0"},
   {
     slug: "filiz", name: "Filiz", image: "/apps/filiz.png",
     accent: "153 225 145", category: "Yaşam Tarzı", version: "1.0",
     description: "Görselli katalogdan çiçeklerinizi seçin, bakım önerilerine bakın ve sulama günlerini takip edin.",
-    status: "Hazırlanıyor",
+    status: "İncelemede",
   },
   {
     slug: "notun-var", name: "Notun Var", image: "/apps/notun-var.png",
     accent: "145 209 82", category: "Üretkenlik", version: "1.0",
     description: "Günlük işleri ve tekrarlayan hatırlatmaları ortak bir sayfada paylaşın. Biriniz görevi tamamladığında herkes görsün.",
-    status: "Hazırlanıyor",
+    status: "İncelemede",
   },
   {
     slug: "retro-snake", name: "Retro Snake", image: "/apps/retro-snake.png",
-    accent: "102 213 154", category: "Oyun", version: "1.0",
+    accent: "102 213 154", category: "Oyun", version: "1.5",
     description: "10 dünya ve 1000 bölüm boyunca yılanına yön ver. Yeni görünümler aç, yemleri topla ve kendi rekorunu geç.",
     status: "App Store’da", appStoreUrl: "https://apps.apple.com/tr/app/retro-snake/id6811011415",
   },
@@ -38,7 +42,7 @@ export const apps: AppInfo[] = [
     description:
       "Renkli blokları eşleştirerek bölümleri tamamlayın, skorunuzu geliştirin ve güçlendiricileri kullanın.",
     status: "App Store’da",
-    version: "1.3",
+    version: "1.7",
     appStoreUrl:
       "https://apps.apple.com/tr/app/bold-block-arcade/id6797037609",
   },
@@ -52,7 +56,7 @@ export const apps: AppInfo[] = [
     description:
       "Her gün kısa tarih bilgileri ve akılda kalan hikâyeler keşfedin; ilgi alanlarınıza göre yeni içeriklere ulaşın.",
     status: "App Store’da",
-    version: "1.0",
+    version: "1.0.2",
     appStoreUrl:
       "https://apps.apple.com/tr/app/history/id6799454064",
   },
@@ -94,7 +98,7 @@ export const apps: AppInfo[] = [
     description:
       "Ruh halinize ve tercihlerinize göre film, dizi ve kitap önerileri keşfedin.",
     status: "App Store’da",
-    version: "1.1",
+    version: "1.2.1",
     appStoreUrl:
       "https://apps.apple.com/tr/app/ne-se%C3%A7sem/id6799610934",
   },
@@ -108,7 +112,7 @@ export const apps: AppInfo[] = [
     description:
       "Araç bilgilerini, bakım kayıtlarını ve ilgili belgeleri tek merkezde düzenleyin.",
     status: "App Store’da",
-    version: "1.0",
+    version: "1.1",
     appStoreUrl:
       "https://apps.apple.com/tr/app/carsave-ai/id6796683831",
   },
@@ -136,7 +140,7 @@ export const apps: AppInfo[] = [
     description:
       "Uygulamalarınızı PIN ve biyometrik doğrulamayla koruyun, odağınızı güçlendirin.",
     status: "App Store’da",
-    version: "1.0.3",
+    version: "1.0.8",
     appStoreUrl:
       "https://apps.apple.com/tr/app/hilock/id6792282040",
   },
@@ -150,7 +154,7 @@ export const apps: AppInfo[] = [
     description:
       "Günlük yemek kararlarını kolaylaştıran pratik iOS uygulaması.",
     status: "App Store’da",
-    version: "1.0.1",
+    version: "1.0.2",
     appStoreUrl:
       "https://apps.apple.com/tr/app/yemekolay/id6795879787",
   },
@@ -164,7 +168,7 @@ export const apps: AppInfo[] = [
     description:
       "Gelir, gider, fatura ve hedeflerinizi tek bir sade finans merkezinde yönetin.",
     status: "App Store’da",
-    version: "1.0.3",
+    version: "1.0.5",
     appStoreUrl:
       "https://apps.apple.com/tr/app/%C3%B6d%C3%BCyorum/id6793859068",
   },
@@ -178,7 +182,7 @@ export const apps: AppInfo[] = [
     description:
       "Reflekslerinizi neon şehirlerde hızlı ve akıcı oyun deneyimiyle sınayın.",
     status: "App Store’da",
-    version: "17",
+    version: "20",
     appStoreUrl:
       "https://apps.apple.com/tr/app/ref-ref-ref/id6788466051",
   },
@@ -192,7 +196,7 @@ export const apps: AppInfo[] = [
     description:
       "Kedinizin sağlık, bakım ve önemli kayıtlarını düzenli biçimde takip edin.",
     status: "App Store’da",
-    version: "1.0.2",
+    version: "1.1.4",
     appStoreUrl:
       "https://apps.apple.com/tr/app/kedilik/id6792054901",
   },
@@ -206,7 +210,7 @@ export const apps: AppInfo[] = [
     description:
       "Namaz vakitleri, kıble, dualar ve günlük ibadet araçlarına kolayca ulaşın.",
     status: "App Store’da",
-    version: "1.07",
+    version: "2.0.1",
     appStoreUrl:
       "https://apps.apple.com/tr/app/ezan-vakti-namaz-ve-k%C4%B1ble/id6790400156",
   },
@@ -232,9 +236,9 @@ export const apps: AppInfo[] = [
     accent: "218 180 79",
     category: "Yaşam",
     description:
-      "Modern bir tarot deneyimiyle kartları keşfedin ve yorumlarınıza odaklanın.",
-    status: "App Store’da",
-    version: "1.1",
+      "Öykü atölyesinde üç karttan yola çıkarak iki farklı son yazın. Hikâyelerinizi karşılaştırın ve arşivleyin.",
+    status: "İncelemede",
+    version: "1.2",
   },
 
   {

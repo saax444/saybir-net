@@ -27,7 +27,7 @@ export default function HushloomPage() {
               katmanlayarak uyku, dinlenme ve odaklanma için kendi ambiyansınızı oluşturun.
             </p>
             <div className={styles.meta}>
-              <span>Sürüm 1.0</span>
+              <span>Sürüm 1.2 · İncelemede</span>
               <span>iPhone</span>
               <span>Free + Premium</span>
             </div>
@@ -40,9 +40,9 @@ export default function HushloomPage() {
         </section>
 
         <section className={styles.content}>
-          <h2>Gerçek seslerle kişisel ambiyans</h2>
+          <h2>Ses yolculuğunuzu çizin</h2><p>Sound Lab bölümünde iki ses seçin. Beş kaydırıcıyla başlangıçtan bitişe kadar hangi sesin öne çıkacağını belirleyin. Eğriyi ters çevirip dinleyin veya farklı geçişleri isim vererek kaydedin.</p>
           <p>
-            Hushloom, 20.012 farklı ses temasını keşfetmenize, ortam kayıtlarını aynı anda
+            Hushloom, farklı ses temalarını keşfetmenize, ortam kayıtlarını aynı anda
             çalmanıza, her katmanın ses seviyesini ayrı ayrı ayarlamanıza ve bir zamanlayıcıyla ambiyanslar oluşturmanıza
             yardımcı olur. Ücretsiz sürümde aynı anda en fazla üç ses ve en fazla bir saatlik
             oturum kullanılabilir. Premium sürüm reklamsız kullanım, daha fazla katman ve 24 saate

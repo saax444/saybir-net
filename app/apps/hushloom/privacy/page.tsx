@@ -19,7 +19,7 @@ export default function HushloomPrivacyPage() {
       <main className={styles.main}>
         <section className={styles.content}>
           <span className={styles.kicker}>Gizlilik</span>
-          <h1>Hushloom Gizlilik Politikası</h1>
+          <h1>Hushloom Gizlilik Politikası</h1><p>Ses yolculuklarının adları, seçilen sesler, süre ve geçiş ayarları cihazda saklanır. Kayıtları yolculuk listesinden silebilirsiniz.</p>
           <p>Son güncelleme: 20 Ağustos 2026</p>
 
           <p>
