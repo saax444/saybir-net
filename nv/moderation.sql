@@ -9,3 +9,6 @@ CREATE TABLE IF NOT EXISTS nv_reports(
  resolved_at timestamptz);
 REVOKE ALL ON nv_reports FROM PUBLIC;
 COMMIT;
+CREATE TABLE IF NOT EXISTS nv_media(
+ path text PRIMARY KEY, payload bytea NOT NULL CHECK(octet_length(payload)<=1500000));
+REVOKE ALL ON nv_media FROM PUBLIC;

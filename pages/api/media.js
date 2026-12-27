@@ -1,5 +1,4 @@
-import {get,put,del} from '@vercel/blob'
-import {scoped,write,rate} from '../../nv/db.js'
+import {attachment,scoped,write,rate} from '../../nv/db.js'
 import {digest} from '../../nv/identity.js'
 export default async function media(req,res){
  res.setHeader('Cache-Control','private, no-store')
@@ -14,21 +13,22 @@ export default async function media(req,res){
  const old=n[kind]
  if(!content&&!remove){
  if(!old)return res.status(404).end()
- const file=await get(old,{access:'private',useCache:false})
+ const file=await attachment(old)
  if(!file)return res.status(404).end()
- return res.status(200).send(Buffer.from(await new Response(file.stream).arrayBuffer()))
+ res.setHeader('Content-Type',kind==='photo'?'image/jpeg':'audio/mp4');return res.status(200).send(file)
  }
  if(p.scope?.[me.id])return res.status(403).end()
  if(remove)delete n[kind]
  else{
  if(typeof content!=='string'||content.length>2000000)return res.status(413).end()
  const bytes=Buffer.from(content,'base64')
+ if(bytes.length<12||bytes.length>1500000)return res.status(400).end()
  if(kind==='photo'?bytes.readUInt16BE(0)!==0xffd8:bytes.toString('ascii',4,8)!=='ftyp')return res.status(400).end()
- const file=await put('media/'+crypto.randomUUID(),bytes,{access:'private',addRandomSuffix:false,contentType:'application/octet-stream'})
- n[kind]=file.pathname
+ n[kind]='media/'+crypto.randomUUID()
+ data.upload={path:n[kind],bytes}
  }
- try{await write(data,version)}catch{if(n[kind])await del(n[kind]);return res.status(409).end()}
- if(old)await del(old)
+ if(old)data.cleanup=[old]
+ try{await write(data,version)}catch(e){return res.status(e.message==='Storage limit'?507:409).end()}
  return res.json({ok:true})
 }
 export const config={api:{bodyParser:{sizeLimit:"3mb"}}}

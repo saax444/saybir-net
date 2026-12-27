@@ -259,14 +259,13 @@ export default async function handler(req,res){
  const n=update.result.pages.find(p=>p.id===body.page).notes.find(n=>n.id===body.key)
  await schedule(body.page,n.id,n.snoozes[update.result.me.id],n.generation,true,update.result.me.id)
  }
+ if(files.length){
+ const keep=new Set(attachments())
+ data.cleanup=files.filter(path=>!keep.has(path))
+ }
  if(update.write){
  try{await write(data,version)}
  catch(e){if(i<3&&/Precondition|already exists|condition/i.test(e.name+e.message))continue;throw e}
- }
- if(files.length){
- const keep=new Set(attachments())
- const lost=files.filter(path=>!keep.has(path))
- if(lost.length)await (await import('@vercel/blob')).del(lost)
  }
  if(update.push)update.result.delivery=await update.push().catch(()=>'failed')
  if(body.op==='register')update.result.signingReady=ready()

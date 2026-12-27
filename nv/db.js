@@ -53,6 +53,13 @@ export async function write(data,version){
  assert.deepEqual(sort(rows.map(x=>x.body)),sort(data[name]))
  }
  }
+ if(data.cleanup?.length)await c.query('delete from nv_media where path=any($1::text[])',[data.cleanup])
+ if(data.upload){
+ const {path,bytes}=data.upload
+ const {rows:[size]}=await c.query('select pg_database_size(current_database())::bigint as used')
+ if(Number(size.used)+bytes.length>400000000)throw Error('Storage limit')
+ await c.query('insert into nv_media(path,payload) values($1,$2)',[path,bytes])
+ }
  if(data.report)await c.query('insert into nv_reports(id,reporter,page,content) values($1,$2,$3,$4)',[crypto.randomUUID(),data.report.reporter,data.report.page,data.report.content])
  await c.query('commit')
  }catch(e){await c.query('rollback');throw e}finally{c.release()}
@@ -79,4 +86,7 @@ export async function scoped(hash,page,accessory=false){
  const data={users:r.users||[],pages:r.pages||[]}
  snapshots.set(data,Object.fromEntries(['users','pages'].map(k=>[k,new Map(data[k].map(x=>[x.id,JSON.stringify(x)]))])))
  return {data,version:r.version}
+}
+export async function attachment(path){
+ return (await pool.query('select payload from nv_media where path=$1',[path])).rows[0]?.payload
 }
