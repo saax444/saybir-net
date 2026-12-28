@@ -13,6 +13,10 @@ export default function Support() {
     <p>Çalgını ve akort düzenini üstteki menüden seç. “Dinlemeye başla” düğmesine dokun ve diğer telleri susturup tek bir tele vur.</p>
     <h3>İbreyi nasıl okuyabilirim?</h3>
     <p>Eksi değer telin pes, artı değer tiz olduğunu gösterir. Doğru teli ve oktavı seçtiğinden emin ol. Burguyu küçük adımlarla çevir. Hedefe ±4 cent yaklaştığında ibre yeşile döner.</p>
+    <h3>Bir oktav uyarısı ne anlama geliyor?</h3>
+    <p>Ölçülen frekans hedefin yaklaşık yarısı veya iki katı. Teli daha fazla germeden önce çalgıyı, seçtiğin teli ve hedef oktavı kontrol et.</p>
+    <h3>Akort olana dek modu ne zaman durur?</h3>
+    <p>Hedefe ±4 cent yakın art arda beş ayrı ölçüm alındığında tekrarlama durur. Ses kesilirse tek tele yeniden vur.</p>
     <h3>Mikrofon sesi algılamıyor</h3>
     <p>iPhone’da Ayarlar → Gizlilik ve Güvenlik → Mikrofon bölümünden SayTuner’a izin ver. Sessiz bir ortamda tekrar dene. Başka bir tel seçiliyorsa istediğin notaya dokunarak hedefi sabitle.</p>
     <h3>Bağlamada hangi teli seçmeliyim?</h3>

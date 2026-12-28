@@ -13,7 +13,7 @@ export type AppInfo = {
 export const apps: AppInfo[] = [
   {"slug": "sancta", "name": "Sancta", "image": "/apps/sancta.png", "category": "Dua ve Tefekkür", "accent": "203 172 110", "description": "İki Kutsal Kitap bölümünü yan yana okuyun, ortak ifadeleri arayın ve seçtiğiniz ayetlerle kendi notlarınızı hazırlayın.", "status": "İncelemede", "version": "1.0"},
   {"slug": "hushloom", "name": "Hushloom", "image": "/apps/hushloom.png", "category": "Ses ve Odaklanma", "accent": "141 176 242", "description": "İki ortam sesi seçin, aralarındaki geçişi beş noktada ayarlayın ve ses yolculuğunuzu kaydedin.", "status": "İncelemede", "version": "1.2"},
-  {"slug": "saytuner", "name": "SayTuner", "image": "/apps/saytuner.png", "category": "Müzik", "accent": "107 211 192", "description": "Çalgınızın akort düzenini seçin. Mikrofonla telin sesini ölçün ve hedef notaya ne kadar yaklaştığınızı görün.", "status": "Hazırlanıyor", "version": "1.0"},
+  {"slug": "saytuner", "name": "SayTuner", "image": "/apps/saytuner.png", "category": "Müzik", "accent": "107 211 192", "description": "Çalgınızın akort düzenini seçin. Mikrofonla telin sesini ölçün ve hedef notaya ne kadar yaklaştığınızı görün.", "status": "İncelemede", "version": "1.0"},
   {"slug": "charai", "name": "Charai", "image": "/apps/charai.png", "category": "Sohbet", "accent": "183 154 255", "description": "Kendi karakterlerinizi tasarlayın, yanıt tarzlarını seçin ve cihazınızda saklanan sohbetlere kaldığınız yerden devam edin.", "status": "Hazırlanıyor", "version": "1.0"},
   {
     slug: "filiz", name: "Filiz", image: "/apps/filiz.png",
@@ -42,7 +42,7 @@ export const apps: AppInfo[] = [
     description:
       "Renkli blokları eşleştirerek bölümleri tamamlayın, skorunuzu geliştirin ve güçlendiricileri kullanın.",
     status: "App Store’da",
-    version: "1.7",
+    version: "1.9",
     appStoreUrl:
       "https://apps.apple.com/tr/app/bold-block-arcade/id6797037609",
   },
@@ -182,7 +182,7 @@ export const apps: AppInfo[] = [
     description:
       "Reflekslerinizi neon şehirlerde hızlı ve akıcı oyun deneyimiyle sınayın.",
     status: "App Store’da",
-    version: "20",
+    version: "21",
     appStoreUrl:
       "https://apps.apple.com/tr/app/ref-ref-ref/id6788466051",
   },

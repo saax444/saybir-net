@@ -78,7 +78,7 @@ export default async function AppPage({ params }: { params: Promise<{ slug: stri
       <section className={styles.hero}>
         <img className={styles.icon} src={app.image} alt={`${app.name} ikonu`} />
         <div><span className={styles.kicker}>{app.category}</span><h1>{app.name}</h1><p>{app.description}</p>
-          <div className={styles.meta}><span>{app.status}</span>{app.version && <span>Sürüm {app.version}</span>}<span>{app.slug === "notun-var" ? "iPhone ve Apple Watch" : ["filiz", "hushloom", "retro-snake", "tartarot"].includes(app.slug) ? "iPhone" : "iPhone ve iPad"}</span></div>
+          <div className={styles.meta}><span>{app.status}</span>{app.version && <span>{app.slug === "hilock" ? "iOS " + app.version + " · macOS 1.1.1" : "Sürüm " + app.version}</span>}<span>{app.slug === "hilock" ? "iPhone, iPad ve Mac" : app.slug === "notun-var" ? "iPhone ve Apple Watch" : ["filiz", "hushloom", "retro-snake", "tartarot"].includes(app.slug) ? "iPhone" : "iPhone ve iPad"}</span></div>
           <div className={styles.actions}>
             {app.slug === "notun-var" && <a className={styles.secondary} href="https://notunvar.saybir.net/">Notun Var sitesi ↗</a>}
             {app.slug === "history" && <a className={styles.secondary} href="https://saax444.github.io/history-site/">HiStory sitesi ↗</a>}
