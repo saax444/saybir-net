@@ -12,7 +12,7 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = createMetadata({
   title: "saybir.net — iOS Uygulamaları ve Yazılım Geliştirme",
-  description: "Saybir.net tarafından geliştirilen iPhone ve iPad uygulamalarını, mobil oyunları ve yazılım projelerini keşfedin.",
+  description: "Aziz Ahmet Saybir’in geliştirdiği iPhone ve iPad uygulamalarını, mobil oyunları ve yazılım projelerini keşfedin.",
   path: "/",
   image: "/icon.png",
 });
@@ -23,7 +23,19 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: serializeSchema(websiteSchema()),
+          __html: serializeSchema({
+            ...websiteSchema(),
+            publisher: {
+              "@type": "Person",
+              "@id": "https://saybir.net/#developer",
+              name: "Aziz Ahmet Saybir",
+              url: "https://saybir.net/",
+              sameAs: [
+                "https://apps.apple.com/tr/developer/aziz-ahmet-saybir/id6788466053",
+                "https://www.linkedin.com/in/azizahmetsaybir/",
+              ],
+            },
+          }),
         }}
       />
       <Header />
@@ -34,6 +46,11 @@ export default function Home() {
         <Process />
         <Contact />
       </main>
+      <p className="container">
+        <a href="https://apps.apple.com/tr/developer/aziz-ahmet-saybir/id6788466053">
+          Aziz Ahmet Saybir’in App Store’daki uygulamaları
+        </a>
+      </p>
       <Footer />
     </>
   );
