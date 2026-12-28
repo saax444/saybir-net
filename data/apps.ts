@@ -11,7 +11,7 @@ export type AppInfo = {
 };
 
 export const apps: AppInfo[] = [
-  {slug: "dreamora", name: "Dreamora", image: "/apps/dreamora.png", category: "Yaşam Tarzı", accent: "170 143 242", description: "Rüyalarını yaz, duygularını ve tekrar eden temaları keşfet. Uyumlu iPhone’larda Image Playground ile günlüğüne görsel ekle.", status: "Hazırlanıyor", version: "1.0"},
+  {slug: "dreamora", name: "Dreamora", image: "/apps/dreamora.png", category: "Yaşam Tarzı", accent: "170 143 242", description: "Rüyalarını yaz, duygularını ve tekrar eden temaları keşfet. Uyumlu iPhone’larda Image Playground ile günlüğüne görsel ekle.", status: "İncelemede", version: "1.0"},
   {"slug": "sancta", "name": "Sancta", "image": "/apps/sancta.png", "category": "Dua ve Tefekkür", "accent": "203 172 110", "description": "İki Kutsal Kitap bölümünü yan yana okuyun, ortak ifadeleri arayın ve seçtiğiniz ayetlerle kendi notlarınızı hazırlayın.", "status": "İncelemede", "version": "1.0"},
   {"slug": "hushloom", "name": "Hushloom", "image": "/apps/hushloom.png", "category": "Ses ve Odaklanma", "accent": "141 176 242", "description": "İki ortam sesi seçin, aralarındaki geçişi beş noktada ayarlayın ve ses yolculuğunuzu kaydedin.", "status": "İncelemede", "version": "1.2"},
   {"slug": "saytuner", "name": "SayTuner", "image": "/apps/saytuner.png", "category": "Müzik", "accent": "107 211 192", "description": "Çalgınızın akort düzenini seçin. Mikrofonla telin sesini ölçün ve hedef notaya ne kadar yaklaştığınızı görün.", "status": "İncelemede", "version": "1.0"},
