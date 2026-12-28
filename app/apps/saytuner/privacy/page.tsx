@@ -1,3 +1,4 @@
+import AppBreadcrumb from "@/components/AppBreadcrumb";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
@@ -7,6 +8,7 @@ export const metadata = createMetadata({
 
 export default function Privacy(){
   return <>
+      <AppBreadcrumb slug="saytuner" name="SayTuner" section="privacy" label="Gizlilik Politikası" />
     <h1>SayTuner Gizlilik Politikası</h1>
     <p>Son güncelleme 24 Aralık 2026</p>
     <p>Bu politika, Aziz Ahmet Saybir tarafından sunulan SayTuner iOS uygulamasını kapsar. SayTuner hesabı açmadan akort yapabilirsiniz.</p>

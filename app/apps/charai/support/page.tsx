@@ -1,3 +1,4 @@
+import AppBreadcrumb from "@/components/AppBreadcrumb";
 import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import {createMetadata} from "@/lib/seo";
@@ -23,7 +24,8 @@ const sections = [
 ];
 export const metadata=createMetadata({title:"Charai desteği",path:"/apps/charai/support",description:sections[0][1].slice(0,155)});
 export default function Page(){
- return <div className={styles.page}><nav className={styles.nav}><div className={styles.navInner}><BrandLogo/><Link className={styles.back} href="/apps/charai">← Charai</Link></div></nav>
+ return <div className={styles.page}>
+      <AppBreadcrumb slug="charai" name="Charai" section="support" label="Destek" /><nav className={styles.nav}><div className={styles.navInner}><BrandLogo/><Link className={styles.back} href="/apps/charai">← Charai</Link></div></nav>
  <main className={styles.main}><article className={styles.content}>
  <h1>Charai desteği</h1>{sections.map(([heading,body],i)=><section key={i}>{heading && <h2>{heading}</h2>}<p>{body}</p></section>)}
  <p><a href="mailto:hello@saybir.net">hello@saybir.net</a></p>

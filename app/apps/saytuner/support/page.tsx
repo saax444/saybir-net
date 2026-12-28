@@ -1,3 +1,4 @@
+import AppBreadcrumb from "@/components/AppBreadcrumb";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
@@ -7,6 +8,7 @@ export const metadata = createMetadata({
 
 export default function Support() {
   return <>
+      <AppBreadcrumb slug="saytuner" name="SayTuner" section="support" label="Destek" />
     <h1>SayTuner Destek</h1>
     <p>Çalgını ve akort düzenini üstteki menüden seç. “Dinlemeye başla” düğmesine dokun ve diğer telleri susturup tek bir tele vur.</p>
     <h3>İbreyi nasıl okuyabilirim?</h3>
