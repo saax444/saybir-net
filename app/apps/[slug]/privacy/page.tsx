@@ -1,3 +1,4 @@
+import AppBreadcrumb from "@/components/AppBreadcrumb";
 import type { Metadata } from "next";
 import { createMetadata } from "@/lib/seo";
 import Link from "next/link";
@@ -626,6 +627,7 @@ export default async function PrivacyPage({
 
   return (
     <div className={styles.page}>
+      <AppBreadcrumb slug={app.slug} name={app.name} section="privacy" label="Gizlilik Politikası" />
       <nav className={styles.nav}>
         <div className={styles.navInner}>
           <BrandLogo />

@@ -1,3 +1,4 @@
+import AppBreadcrumb from "@/components/AppBreadcrumb";
 import { createMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -9,6 +10,7 @@ import styles from "../../[slug]/app-page.module.css";
 export default function HushloomPrivacyPage() {
   return (
     <div className={styles.page}>
+      <AppBreadcrumb slug="hushloom" name="Hushloom" section="privacy" label="Gizlilik Politikası" />
       <nav className={styles.nav}>
         <div className={styles.navInner}>
           <BrandLogo />
