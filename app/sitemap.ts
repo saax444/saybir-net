@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { url: absoluteUrl(`/apps/${app.slug}/privacy`), priority: 0.6 },
     ];
 
-    if (["hushloom","sancta"].includes(app.slug)) {
+    if (["hushloom","sancta","kesitcep"].includes(app.slug)) {
       pages.push({
         url: absoluteUrl(`/apps/${app.slug}/terms`),
         priority: 0.6,

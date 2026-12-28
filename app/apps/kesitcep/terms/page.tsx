@@ -1,0 +1,2 @@
+export const metadata = { title: "KesitCep · Kullanım Koşulları" };
+export default function Page(){return <><h1>KesitCep Kullanım Koşulları</h1><p>KesitCep ücretsiz bir planlama aracıdır. Hesaplar girdiğiniz ölçülere dayanır. Önce uzun parçaları yerleştiren yöntem en düşük fireyi garanti etmez. Kesimden önce gerçek malzemeyi, bıçak kalınlığını ve ölçüleri doğrulayın.</p><p>Önemli planların bir kopyasını paylaşım menüsünden saklayabilirsiniz. Uygulamayı kaldırmak yerel kayıtları siler.</p></>}
