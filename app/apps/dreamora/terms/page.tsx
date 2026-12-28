@@ -1,0 +1,3 @@
+import { createMetadata } from "@/lib/seo";
+export const metadata=createMetadata({title:"Dreamora · Kullanım Koşulları",path:"/apps/dreamora/terms",description:"Dreamora rüya günlüğü için Kullanım Koşulları."});
+export default function Page(){return <><h1>Dreamora Kullanım Koşulları</h1><p>Dreamora kişisel günlük tutmak için ücretsiz sunulur. Reklam, abonelik ve uygulama içi satın alma içermez. Duygu ve etiket sayıları kendi kayıtlarından hesaplanır.</p><p>Görsel oluşturma isteğe bağlıdır. Image Playground ve diktenin kullanılabilirliği cihaza, yazılıma, dile ve bölgeye bağlıdır. Apple’ın ilgili hizmet koşulları geçerlidir.</p><p>Cihazını değiştirmeden veya uygulamayı kaldırmadan önce yedeklerini kontrol et. Dreamora’nın sunucuda günlük kopyası yoktur.</p></>}
