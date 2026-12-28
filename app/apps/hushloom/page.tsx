@@ -1,3 +1,5 @@
+import { getApp } from "@/data/apps";
+import { mobileApplicationSchema, appBreadcrumbSchema, serializeSchema } from "@/lib/schema";
 import { createMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -7,8 +9,17 @@ import styles from "../[slug]/app-page.module.css";
 
 
 export default function HushloomPage() {
+  const app = getApp("hushloom");
   return (
     <div className={styles.page}>
+      {app && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: serializeSchema([mobileApplicationSchema(app), appBreadcrumbSchema(app)]),
+          }}
+        />
+      )}
       <nav className={styles.nav}>
         <div className={styles.navInner}>
           <BrandLogo />
