@@ -8,6 +8,7 @@ export type AppInfo = {
   status: "App Store’da" | "İncelemede" | "Hazırlanıyor";
   appStoreUrl?: string;
   version?: string;
+  pendingVersion?: string;
 };
 
 export const apps: AppInfo[] = [
@@ -141,7 +142,7 @@ export const apps: AppInfo[] = [
     description:
       "Uygulamalarınızı PIN ve biyometrik doğrulamayla koruyun, odağınızı güçlendirin.",
     status: "App Store’da",
-    version: "1.0.8",
+    version: "1.0.9",
     appStoreUrl:
       "https://apps.apple.com/tr/app/hilock/id6792282040",
   },
@@ -197,6 +198,7 @@ export const apps: AppInfo[] = [
     description:
       "Kedinizin sağlık, bakım ve önemli kayıtlarını düzenli biçimde takip edin.",
     status: "App Store’da",
+    pendingVersion: "1.1.5",
     version: "1.1.4",
     appStoreUrl:
       "https://apps.apple.com/tr/app/kedilik/id6792054901",

@@ -185,6 +185,7 @@ const supportBySlug: Record<string, SupportConfig> = {
   "kedilik": {
     intro: "Kedilik için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
     topics: [
+      "1.1.5 sürümünden itibaren profil değişikliklerini korumak için düzenlemeye dönüp kaydedin. Fotoğraf okunamazsa başka bir görsel seçin.",
       "Uygulama içerikleri",
       "Favoriler ve tercihler",
       "Cihaz izinleri",
