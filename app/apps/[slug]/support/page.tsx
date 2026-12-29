@@ -44,6 +44,7 @@ const supportBySlug: Record<string, SupportConfig> = {
   "carsave-ai": {
     intro: "CarSave AI için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
     topics: [
+      "1.1.1 sürümünden itibaren yinelenen bakım uyarısı görürseniz aracı, günü, kilometreyi, işlemi ve durumunu kontrol edin. Yalnızca ikinci kayıt gerekiyorsa onaylayın.",
       "Araç ekleme ve düzenleme",
       "Yakıt/şarj kayıtları",
       "Bakım, servis ve masraflar",
