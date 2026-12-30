@@ -115,8 +115,7 @@ export const apps: AppInfo[] = [
     description:
       "Araç bilgilerini, bakım kayıtlarını ve ilgili belgeleri tek merkezde düzenleyin.",
     status: "App Store’da",
-    pendingVersion: "1.1.1",
-    version: "1.1",
+    version: "1.1.1",
     appStoreUrl:
       "https://apps.apple.com/tr/app/carsave-ai/id6796683831",
   },
