@@ -21,7 +21,8 @@ export const apps: AppInfo[] = [
     slug: "filiz", name: "Filiz", image: "/apps/filiz.png",
     accent: "153 225 145", category: "Yaşam Tarzı", version: "1.0",
     description: "Görselli katalogdan çiçeklerinizi seçin, bakım önerilerine bakın ve sulama günlerini takip edin.",
-    status: "İncelemede",
+    status: "App Store’da",
+    appStoreUrl: "https://apps.apple.com/tr/app/filiz-bitki-bak%C4%B1m%C4%B1/id6852661350",
   },
   {
     slug: "notun-var", name: "Notun Var", image: "/apps/notun-var.png",
@@ -144,6 +145,7 @@ export const apps: AppInfo[] = [
       "Uygulamalarınızı PIN ve biyometrik doğrulamayla koruyun, odağınızı güçlendirin.",
     status: "App Store’da",
     version: "1.0.9",
+    pendingVersion: "1.1.1",
     appStoreUrl:
       "https://apps.apple.com/tr/app/hilock/id6792282040",
   },
@@ -199,8 +201,7 @@ export const apps: AppInfo[] = [
     description:
       "Kedinizin sağlık, bakım ve önemli kayıtlarını düzenli biçimde takip edin.",
     status: "App Store’da",
-    pendingVersion: "1.1.5",
-    version: "1.1.4",
+    version: "1.1.5",
     appStoreUrl:
       "https://apps.apple.com/tr/app/kedilik/id6792054901",
   },
