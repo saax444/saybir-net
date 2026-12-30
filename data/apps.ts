@@ -215,6 +215,7 @@ export const apps: AppInfo[] = [
       "Namaz vakitleri, kıble, dualar ve günlük ibadet araçlarına kolayca ulaşın.",
     status: "App Store’da",
     version: "2.0.1",
+    pendingVersion: "2.0.2",
     appStoreUrl:
       "https://apps.apple.com/tr/app/ezan-vakti-namaz-ve-k%C4%B1ble/id6790400156",
   },
@@ -255,6 +256,7 @@ export const apps: AppInfo[] = [
       "Günlük su hedefinizi takip edin ve düzenli içme alışkanlığı oluşturun.",
     status: "App Store’da",
     version: "1.0.1",
+    pendingVersion: "1.0.2",
     appStoreUrl:
       "https://apps.apple.com/tr/app/susad%C4%B1m/id6792691032",
   },
