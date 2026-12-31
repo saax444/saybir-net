@@ -76,7 +76,7 @@ const supportBySlug: Record<string, SupportConfig> = {
         ],
   },
   "susadim": {
-    intro: "Susadım için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
+    intro: "Yanlış miktar eklediyseniz ana ekranda “Son kaydı geri al” düğmesine dokunun. İstatistiklerde haftalık karşılaştırmayı görmek için önceki haftaya ait kayıt gerekir.",
     topics: [
       "Su tüketimi ve hedef",
       "Hatırlatmalar",
