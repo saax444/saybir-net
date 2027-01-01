@@ -74,6 +74,7 @@ export const apps: AppInfo[] = [
       "Bisiklet sürüşlerinizi kaydedin, rotalarınızı planlayın, bakım takibini yönetin ve Apple Health ile sürüş verilerinizi tek yerde takip edin.",
     status: "App Store’da",
     version: "1.0",
+    pendingVersion: "1.0.1",
     appStoreUrl:
       "https://apps.apple.com/tr/app/velomate/id6801481744",
   },
