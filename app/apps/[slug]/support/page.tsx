@@ -87,7 +87,7 @@ const supportBySlug: Record<string, SupportConfig> = {
         ],
   },
   "ezan-vakti": {
-    intro: "Ezan Vakti: Namaz ve Kıble için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
+    intro: "Şehirlerim ekranından birden fazla şehrin namaz vakitlerini takip edebilirsiniz. Şehir eklemek mevcut konumunuzu veya bildirim ayarlarınızı değiştirmez.",
     topics: [
       "Namaz vakitleri",
       "Konum/şehir",

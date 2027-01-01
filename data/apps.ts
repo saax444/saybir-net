@@ -214,8 +214,7 @@ export const apps: AppInfo[] = [
     description:
       "Namaz vakitleri, kıble, dualar ve günlük ibadet araçlarına kolayca ulaşın.",
     status: "App Store’da",
-    version: "2.0.2",
-    pendingVersion: "2.0.3",
+    version: "2.0.3",
     appStoreUrl:
       "https://apps.apple.com/tr/app/ezan-vakti-namaz-ve-k%C4%B1ble/id6790400156",
   },
