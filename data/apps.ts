@@ -173,6 +173,7 @@ export const apps: AppInfo[] = [
       "Gelir, gider, fatura ve hedeflerinizi tek bir sade finans merkezinde yönetin.",
     status: "App Store’da",
     version: "1.0.5",
+    pendingVersion: "1.0.6",
     appStoreUrl:
       "https://apps.apple.com/tr/app/%C3%B6d%C3%BCyorum/id6793859068",
   },

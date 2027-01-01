@@ -66,7 +66,7 @@ const supportBySlug: Record<string, SupportConfig> = {
         ],
   },
   "oduyorum": {
-    intro: "Ödüyorum için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
+    intro: "1.0.6 sürümünde zil simgesinden bekleyen ödemeleri açabilirsiniz. Ana ekranda bir işleme dokunarak kaydı düzenleyebilir, Tümünü Gör ile işlem listesine geçebilirsiniz.",
     topics: [
       "Gelir/gider kayıtları",
       "Fatura ve abonelikler",
@@ -100,7 +100,7 @@ const supportBySlug: Record<string, SupportConfig> = {
         ],
   },
   "melodymap": {
-    intro: "Melody Map için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
+    intro: "Şarkı önermek için Apple Music katalog iznini kontrol edin. Erişim vermeden devam ederseniz katalog araması kullanılamaz.",
     topics: [
       "Müzik içeriklerinin yüklenmesi",
       "Harici müzik hizmeti bağlantıları",
@@ -121,7 +121,7 @@ const supportBySlug: Record<string, SupportConfig> = {
         ],
   },
   "velomate": {
-    intro: "VeloMate için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
+    intro: "Sürüşünüzün haritada görünmesi için konum iznini kontrol edin. Apple Sağlık iznini iPhone ayarlarından ayrıca yönetebilirsiniz.",
     topics: [
       "Temel uygulama özellikleri",
       "Cihaz izinleri",
