@@ -22,7 +22,7 @@ export default function Support() {
     <h3>Bağlamada hangi teli seçmeliyim?</h3>
     <p>Kısa sap veya bozuk düzeni seç. Tel grupları alt, orta ve üst sırasıyla gösterilir. Önce ana telleri, ardından oktav tellerini kromatik modda kontrol et.</p>
     <h3>Referans sesini nasıl kullanabilirim?</h3>
-    <p>Oynat simgesinin yanından notayı ve süreyi seç. “Akort olana dek” seçeneği önce örnek sesi çalar, ardından telini dinler. Sürekli sesi durdurmak için kare simgesine dokun.</p>
+    <p>Oynat simgesinin yanından notayı ve süreyi seç. 1.0.1 sürümünde ses yumuşak başlar ve çalınan frekans ekranda görünür. “Akort olana dek” seçeneği önce örnek sesi çalar, ardından telini dinler. Sürekli sesi durdurmak için kare simgesine dokun.</p>
     <h3>Pro aldım, reklam görüyorum</h3>
     <p>Satın alırken kullandığın Apple hesabıyla App Store’a giriş yaptığını kontrol et. İnternete bağlanıp SayTuner’da PRO → Satın alımları geri yükle seçeneğini kullan. Pro tek seferlik bir satın alımdır.</p>
     <h3>Yardıma mı ihtiyacın var?</h3>
