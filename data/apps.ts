@@ -88,6 +88,7 @@ export const apps: AppInfo[] = [
       "Müzik zevkinize göre yeni şarkılar ve kişiselleştirilmiş öneriler keşfedin.",
     status: "App Store’da",
     version: "1.0",
+    pendingVersion: "1.0.1",
     appStoreUrl:
       "https://apps.apple.com/tr/app/melody-map/id6797370899",
   },
