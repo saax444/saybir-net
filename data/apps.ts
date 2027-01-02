@@ -19,8 +19,8 @@ export const apps: AppInfo[] = [
   {"slug": "charai", "name": "Charai", "image": "/apps/charai.png", "category": "Sohbet", "accent": "183 154 255", "description": "Kendi karakterlerinizi tasarlayın, yanıt tarzlarını seçin ve cihazınızda saklanan sohbetlere kaldığınız yerden devam edin.", "status": "Hazırlanıyor", "version": "1.0"},
   {
     slug: "filiz", name: "Filiz", image: "/apps/filiz.png",
-    accent: "153 225 145", category: "Yaşam Tarzı", version: "1.0",
-    description: "Görselli katalogdan çiçeklerinizi seçin, bakım önerilerine bakın ve sulama günlerini takip edin.",
+    accent: "153 225 145", category: "Yaşam Tarzı", version: "1.1",
+    description: "Çevrimdışı katalogda 3.783 bitkinin fotoğraflarını inceleyin, bakım önerilerine bakın ve sulama günlerini takip edin.",
     status: "App Store’da",
     appStoreUrl: "https://apps.apple.com/tr/app/filiz-bitki-bak%C4%B1m%C4%B1/id6852661350",
   },
