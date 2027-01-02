@@ -6,6 +6,7 @@ import BrandLogo from "@/components/BrandLogo";
 import styles from "../../[slug]/app-page.module.css";
 
 const topics = [
+  ["İlerlemeyi taşımak", "Ayarlar’da Yedek kaydet ile bir dosya oluşturun. Yedek içe aktar ile dosyayı seçtiğinizde ilerlemeniz birleştirilir. Canlar ve abonelik yedeğe dahil değildir."],
   ["Kontroller ve oyun kuralları", "Yılan yatay giderken başının üstüne veya altına; dikey giderken soluna veya sağına dokunarak dönün. Her yem bölüm hedefine 1 ekler. Tek yenilemeyen engel türü taştır; taşlar ve taş duvarlar turu bitirir. 11. bölümden itibaren düz duvarlar başlar, ileri bölümlerde uzar ve çoğalır. Kenara veya kendi gövdenize çarpmak da turu bitirir."],
   ["Canlar ve antrenman", "Normal oyunda çarpışma bir can götürür. En fazla 5 can bulunur. İsteğe bağlı ödüllü reklam tamamlanıp doğrulandığında canlar 5’e tamamlanır. Antrenman can tüketmez; bölüm ilerlemesi ve kalıcı ödül kazandırmaz."],
   ["Reklamsız ve sınırsız can", "Premium, aylık otomatik yenilenen aboneliktir. ABD baz fiyatı aylık 2,99 USD’dir; Apple ekranındaki yerel fiyat geçerlidir. Abonelik aktifken reklamlar kaldırılır ve sınırsız can açılır. Yenilemeyi önlemek için dönem bitiminden en az 24 saat önce Apple Hesabınızın Abonelikler bölümünden iptal edin. İptalden sonra erişim ödenen dönemin sonuna kadar sürer. Özellikler açılmadıysa aynı Apple Hesabı ile Ayarlar → Satın alımları geri yükle yolunu kullanın. Bekleyen satın alma onaylanana kadar özellikler açılmaz."],

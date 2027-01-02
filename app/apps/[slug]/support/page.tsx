@@ -110,7 +110,7 @@ const supportBySlug: Record<string, SupportConfig> = {
         ],
   },
   "history": {
-    intro: "HiStory için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
+    intro: "Keşfet’te bir konu yazıp Ara’ya dokunun. Günün hikâyesi ücretsiz açılır. Quiz’de bir yanıt seçerek açıklamayı okuyabilirsiniz.",
     topics: [
       "Günlük bilgiler",
       "İlgi alanları",
@@ -142,7 +142,7 @@ const supportBySlug: Record<string, SupportConfig> = {
         ],
   },
   "vibelens": {
-    intro: "VibeLens için teknik destek, kullanım soruları ve geri bildirimler bu sayfa üzerinden yönetilir.",
+    intro: "Karşılıklı mesajların okunabildiği bir ekran görüntüsü seçin. Sohbet doğrulanamazsa analiz hakkınız geri verilir. Başka görsel seç ile tekrar deneyebilirsiniz.",
     topics: [
       "Analiz özellikleri",
       "Kullanıcı girdileri",

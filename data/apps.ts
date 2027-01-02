@@ -34,7 +34,9 @@ export const apps: AppInfo[] = [
     slug: "retro-snake", name: "Retro Snake", image: "/apps/retro-snake.png",
     accent: "102 213 154", category: "Oyun", version: "1.5",
     description: "10 dünya ve 1000 bölüm boyunca yılanına yön ver. Yeni görünümler aç, yemleri topla ve kendi rekorunu geç.",
-    status: "App Store’da", appStoreUrl: "https://apps.apple.com/tr/app/retro-snake/id6811011415",
+    status: "App Store’da",
+    pendingVersion: "1.5.1",
+    appStoreUrl: "https://apps.apple.com/tr/app/retro-snake/id6811011415",
   },
   {
     slug: "bold-block-arcade",
@@ -60,6 +62,7 @@ export const apps: AppInfo[] = [
       "Her gün kısa tarih bilgileri ve akılda kalan hikâyeler keşfedin; ilgi alanlarınıza göre yeni içeriklere ulaşın.",
     status: "App Store’da",
     version: "1.0.2",
+    pendingVersion: "1.0.3",
     appStoreUrl:
       "https://apps.apple.com/tr/app/history/id6799454064",
   },
@@ -132,6 +135,7 @@ export const apps: AppInfo[] = [
       "Sohbet ekran görüntülerindeki iletişim sinyallerini gizlilik odaklı analiz edin.",
     status: "App Store’da",
     version: "1.0.1",
+    pendingVersion: "1.0.2",
     appStoreUrl:
       "https://apps.apple.com/tr/app/vibelens/id6795049298",
   },
